@@ -9382,5 +9382,82 @@
       }
     },
     "races": []
+  },
+  {
+    "date": "2026-12-01",
+    "summary": {
+      "overall_pct": 100.0,
+      "win_pct": 100.0,
+      "ew_pct": null,
+      "win_correct": 1,
+      "win_total": 1,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": 138.0,
+      "win_roi": 138.0,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 1.0,
+        "win_ret": 2.38,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 1,
+        "sp": 0
+      },
+      "roi_forecast": {
+        "stake": 1.0,
+        "ret": 3.0
+      },
+      "fav": {
+        "stake": 1.0,
+        "ret": 2.38,
+        "wins": 1
+      },
+      "top_pick": {
+        "wins": 16,
+        "total": 36,
+        "stake": 36.0,
+        "ret": 39.5,
+        "roi": 9.7
+      }
+    },
+    "races": [
+      {
+        "course": "Kempton",
+        "time": "17:00",
+        "race_name": "Try Unibet's New Smartview Racecards Handicap",
+        "date": "2026-12-01",
+        "winner": "Split Elevens",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 2.2,
+            "horse": "Split Elevens",
+            "score": 73.1,
+            "odds": "2/1",
+            "label": "Strong Win Bet",
+            "best_odds": 2.38,
+            "primary": true,
+            "settle_odds": 2.38,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Split Elevens"
+      }
+    ]
   }
 ]
