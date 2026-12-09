@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T19:43:23.601021Z",
+  "generated_at": "2026-12-09T20:03:28.700243Z",
   "races": [
     {
       "id": "lingfield-952463",
@@ -22852,8 +22852,8 @@
       "going": "Standard / Slow",
       "race_class": "6",
       "prize": "3092.0 GBP",
-      "num_runners": 12,
-      "ew_places": 4,
+      "num_runners": 11,
+      "ew_places": 3,
       "date": "2026-12-09",
       "runners": [
         {
@@ -22878,9 +22878,9 @@
           "consensus_odds_dec": 7.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203002.png",
-          "score": 50.6,
+          "score": 49.8,
           "components": {
-            "odds_value": 44.4,
+            "odds_value": 39.8,
             "recent_form": 65.7,
             "consistency": 66.7,
             "jockey": 88.1,
@@ -22902,74 +22902,16 @@
             "official_rating": 60
           },
           "value": {
-            "model_prob": 0.104,
-            "market_prob": 0.107,
-            "edge": -0.003,
+            "model_prob": 0.102,
+            "market_prob": 0.106,
+            "edge": -0.004,
             "market_basis": "book"
           },
           "recommendation": {
             "type": "Skip",
-            "confidence": 20,
+            "confidence": 19,
             "label": "Skip",
             "reasoning": "solid recent form; consistent placer (66% placed)"
-          }
-        },
-        {
-          "horse": "Hint Of The Jungle",
-          "country": "GB",
-          "jockey": "Luke Catton",
-          "trainer": "M Murphy",
-          "form": "210873",
-          "age": "5",
-          "weight": "9-7",
-          "draw": "4",
-          "odds_str": "5/1",
-          "odds_dec": 6.0,
-          "best_odds_dec": 6.5,
-          "best_odds_book": "Betfair Sportsbook",
-          "priced_books": 3,
-          "book_odds": {
-            "Betfair Sportsbook": 6.5,
-            "Paddy Power": 6.5,
-            "Sky Bet v2": 6.5
-          },
-          "consensus_odds_dec": 6.5,
-          "book_spread": 1.0,
-          "silk_url": "20261209kmp203006.png",
-          "score": 42.9,
-          "components": {
-            "odds_value": 63.0,
-            "recent_form": 38.3,
-            "consistency": 50.0,
-            "jockey": 47.4,
-            "trainer": 30.6,
-            "weight": 40.0,
-            "absence_pen": 0.0,
-            "going_factor": 1.0,
-            "distance": 49.8,
-            "distance_meta": {
-              "n": 6,
-              "relevance": 4.41,
-              "quality": 0.5
-            },
-            "freshness": 70.0,
-            "last_ran_days": 12,
-            "timeform": 80.0,
-            "timeform_stars": 4,
-            "class_or": 60.0,
-            "official_rating": 58
-          },
-          "value": {
-            "model_prob": 0.113,
-            "market_prob": 0.115,
-            "edge": -0.002,
-            "market_basis": "book"
-          },
-          "recommendation": {
-            "type": "Skip",
-            "confidence": 17,
-            "label": "Skip",
-            "reasoning": "moderate form; consistent placer (50% placed)"
           }
         },
         {
@@ -22994,9 +22936,9 @@
           "consensus_odds_dec": 21.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203010.png",
-          "score": 42.8,
+          "score": 42.1,
           "components": {
-            "odds_value": 38.3,
+            "odds_value": 34.2,
             "recent_form": 65.3,
             "consistency": 37.2,
             "jockey": 32.8,
@@ -23018,16 +22960,74 @@
             "official_rating": 57
           },
           "value": {
-            "model_prob": 0.03,
-            "market_prob": 0.036,
+            "model_prob": 0.029,
+            "market_prob": 0.035,
             "edge": -0.006,
             "market_basis": "book"
           },
           "recommendation": {
             "type": "Skip",
-            "confidence": 17,
+            "confidence": 16,
             "label": "Skip",
             "reasoning": "solid recent form; placed last time out; consistent placer (50% placed)"
+          }
+        },
+        {
+          "horse": "Hint Of The Jungle",
+          "country": "GB",
+          "jockey": "Luke Catton",
+          "trainer": "M Murphy",
+          "form": "210873",
+          "age": "5",
+          "weight": "9-7",
+          "draw": "4",
+          "odds_str": "5/1",
+          "odds_dec": 6.0,
+          "best_odds_dec": 6.5,
+          "best_odds_book": "Betfair Sportsbook",
+          "priced_books": 3,
+          "book_odds": {
+            "Betfair Sportsbook": 6.5,
+            "Paddy Power": 6.5,
+            "Sky Bet v2": 6.5
+          },
+          "consensus_odds_dec": 6.5,
+          "book_spread": 1.0,
+          "silk_url": "20261209kmp203006.png",
+          "score": 41.8,
+          "components": {
+            "odds_value": 56.8,
+            "recent_form": 38.3,
+            "consistency": 50.0,
+            "jockey": 47.4,
+            "trainer": 30.6,
+            "weight": 40.0,
+            "absence_pen": 0.0,
+            "going_factor": 1.0,
+            "distance": 49.8,
+            "distance_meta": {
+              "n": 6,
+              "relevance": 4.41,
+              "quality": 0.5
+            },
+            "freshness": 70.0,
+            "last_ran_days": 12,
+            "timeform": 80.0,
+            "timeform_stars": 4,
+            "class_or": 60.0,
+            "official_rating": 58
+          },
+          "value": {
+            "model_prob": 0.111,
+            "market_prob": 0.114,
+            "edge": -0.003,
+            "market_basis": "book"
+          },
+          "recommendation": {
+            "type": "Skip",
+            "confidence": 16,
+            "label": "Skip",
+            "reasoning": "moderate form; consistent placer (50% placed)"
           }
         },
         {
@@ -23041,20 +23041,20 @@
           "draw": "6",
           "odds_str": "6/1",
           "odds_dec": 7.0,
-          "best_odds_dec": 3.25,
+          "best_odds_dec": 3.0,
           "best_odds_book": "Betfair Sportsbook",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 3.25,
-            "Paddy Power": 3.25,
-            "Sky Bet v2": 3.25
+            "Betfair Sportsbook": 3.0,
+            "Paddy Power": 3.0,
+            "Sky Bet v2": 3.0
           },
-          "consensus_odds_dec": 3.25,
+          "consensus_odds_dec": 3.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203005.png",
-          "score": 42.0,
+          "score": 41.0,
           "components": {
-            "odds_value": 52.4,
+            "odds_value": 47.1,
             "recent_form": 40.3,
             "consistency": 33.3,
             "jockey": 69.4,
@@ -23076,9 +23076,9 @@
             "official_rating": 58
           },
           "value": {
-            "model_prob": 0.25,
-            "market_prob": 0.231,
-            "edge": 0.02,
+            "model_prob": 0.268,
+            "market_prob": 0.248,
+            "edge": 0.021,
             "market_basis": "book"
           },
           "recommendation": {
@@ -23110,9 +23110,9 @@
           "consensus_odds_dec": 4.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203009.png",
-          "score": 36.7,
+          "score": 35.9,
           "components": {
-            "odds_value": 38.3,
+            "odds_value": 34.2,
             "recent_form": 41.0,
             "consistency": 16.7,
             "jockey": 56.1,
@@ -23134,9 +23134,9 @@
             "official_rating": 57
           },
           "value": {
-            "model_prob": 0.197,
-            "market_prob": 0.187,
-            "edge": 0.01,
+            "model_prob": 0.193,
+            "market_prob": 0.186,
+            "edge": 0.008,
             "market_basis": "book"
           },
           "recommendation": {
@@ -23168,9 +23168,9 @@
           "consensus_odds_dec": 19.62,
           "book_spread": 1.105,
           "silk_url": "20261209kmp203003.png",
-          "score": 35.9,
+          "score": 35.7,
           "components": {
-            "odds_value": 2.0,
+            "odds_value": 0.9,
             "recent_form": 44.7,
             "consistency": 66.7,
             "jockey": 48.0,
@@ -23192,8 +23192,8 @@
             "official_rating": 60
           },
           "value": {
-            "model_prob": 0.03,
-            "market_prob": 0.036,
+            "model_prob": 0.029,
+            "market_prob": 0.035,
             "edge": -0.006,
             "market_basis": "book"
           },
@@ -23215,20 +23215,20 @@
           "draw": "1",
           "odds_str": "8/1",
           "odds_dec": 9.0,
-          "best_odds_dec": 4.0,
+          "best_odds_dec": 3.75,
           "best_odds_book": "Paddy Power",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 3.75,
-            "Paddy Power": 4.0,
-            "Sky Bet v2": 4.0
+            "Betfair Sportsbook": 3.5,
+            "Paddy Power": 3.75,
+            "Sky Bet v2": 3.75
           },
-          "consensus_odds_dec": 3.91,
-          "book_spread": 1.067,
+          "consensus_odds_dec": 3.66,
+          "book_spread": 1.071,
           "silk_url": "20261209kmp203004.png",
-          "score": 34.7,
+          "score": 34.0,
           "components": {
-            "odds_value": 38.3,
+            "odds_value": 34.2,
             "recent_form": 40.0,
             "consistency": 0,
             "jockey": 62.7,
@@ -23250,8 +23250,8 @@
             "official_rating": 59
           },
           "value": {
-            "model_prob": 0.197,
-            "market_prob": 0.187,
+            "model_prob": 0.208,
+            "market_prob": 0.198,
             "edge": 0.01,
             "market_basis": "book"
           },
@@ -23284,9 +23284,9 @@
           "consensus_odds_dec": 34.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203007.png",
-          "score": 33.6,
+          "score": 33.3,
           "components": {
-            "odds_value": 15.0,
+            "odds_value": 12.9,
             "recent_form": 26.7,
             "consistency": 33.3,
             "jockey": 36.5,
@@ -23342,9 +23342,9 @@
           "consensus_odds_dec": 81.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203011.png",
-          "score": 30.0,
+          "score": 29.8,
           "components": {
-            "odds_value": 6.0,
+            "odds_value": 4.6,
             "recent_form": 34.7,
             "consistency": 33.3,
             "jockey": 30.9,
@@ -23369,64 +23369,6 @@
             "model_prob": 0.006,
             "market_prob": 0.009,
             "edge": -0.003,
-            "market_basis": "book"
-          },
-          "recommendation": {
-            "type": "Skip",
-            "confidence": 12,
-            "label": "Skip",
-            "reasoning": "poor recent form"
-          }
-        },
-        {
-          "horse": "Toralou",
-          "country": "GB",
-          "jockey": "Daniel Muscutt",
-          "trainer": "M Pattinson",
-          "form": "267476",
-          "age": "5",
-          "weight": "9-5",
-          "draw": "14",
-          "odds_str": "20/1",
-          "odds_dec": 21.0,
-          "best_odds_dec": 34.0,
-          "best_odds_book": "Sky Bet v2",
-          "priced_books": 3,
-          "book_odds": {
-            "Betfair Sportsbook": 31.0,
-            "Paddy Power": 31.0,
-            "Sky Bet v2": 34.0
-          },
-          "consensus_odds_dec": 31.94,
-          "book_spread": 1.097,
-          "silk_url": "20261209kmp203012.png",
-          "score": 28.8,
-          "components": {
-            "odds_value": 10.1,
-            "recent_form": 30.0,
-            "consistency": 16.7,
-            "jockey": 56.0,
-            "trainer": 47.8,
-            "weight": 80.0,
-            "absence_pen": 0.0,
-            "going_factor": 1.0,
-            "distance": 42.2,
-            "distance_meta": {
-              "n": 6,
-              "relevance": 3.82,
-              "quality": 0.4
-            },
-            "freshness": 59.6,
-            "last_ran_days": 62,
-            "timeform": 40.0,
-            "timeform_stars": 2,
-            "class_or": 20.0,
-            "official_rating": 56
-          },
-          "value": {
-            "model_prob": 0.017,
-            "market_prob": 0.022,
-            "edge": -0.005,
             "market_basis": "book"
           },
           "recommendation": {
@@ -23458,9 +23400,9 @@
           "consensus_odds_dec": 39.19,
           "book_spread": 1.139,
           "silk_url": "20261209kmp203008.png",
-          "score": 24.2,
+          "score": 24.0,
           "components": {
-            "odds_value": 2.0,
+            "odds_value": 0.9,
             "recent_form": 24.3,
             "consistency": 16.7,
             "jockey": 38.8,
@@ -23484,7 +23426,7 @@
           "value": {
             "model_prob": 0.014,
             "market_prob": 0.018,
-            "edge": -0.004,
+            "edge": -0.005,
             "market_basis": "book"
           },
           "recommendation": {
@@ -23516,9 +23458,9 @@
           "consensus_odds_dec": 26.0,
           "book_spread": 1.0,
           "silk_url": "20261209kmp203013.png",
-          "score": 24.0,
+          "score": 23.7,
           "components": {
-            "odds_value": 10.1,
+            "odds_value": 8.3,
             "recent_form": 20.0,
             "consistency": 0,
             "jockey": 42.6,
@@ -23570,6 +23512,40 @@
           "consensus_odds_dec": null,
           "book_spread": null,
           "silk_url": "20261209kmp203001.png",
+          "score": null,
+          "components": {},
+          "value": {
+            "model_prob": null,
+            "market_prob": null,
+            "edge": null,
+            "market_basis": null
+          },
+          "non_runner": true,
+          "recommendation": {
+            "type": "Skip",
+            "confidence": 0,
+            "label": "Non-runner",
+            "reasoning": "withdrawn — will not run"
+          }
+        },
+        {
+          "horse": "Toralou",
+          "country": "GB",
+          "jockey": "Daniel Muscutt",
+          "trainer": "M Pattinson",
+          "form": "267476",
+          "age": "5",
+          "weight": "9-5",
+          "draw": "14",
+          "odds_str": "20/1",
+          "odds_dec": 21.0,
+          "best_odds_dec": null,
+          "best_odds_book": null,
+          "priced_books": 0,
+          "book_odds": {},
+          "consensus_odds_dec": null,
+          "book_spread": null,
+          "silk_url": "20261209kmp203012.png",
           "score": null,
           "components": {},
           "value": {
