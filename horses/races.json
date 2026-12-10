@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T17:42:39.251621Z",
+  "generated_at": "2026-12-10T18:02:39.919073Z",
   "races": [
     {
       "id": "warwick-953208",
@@ -13810,8 +13810,8 @@
           },
           "value": {
             "model_prob": 0.249,
-            "market_prob": 0.23,
-            "edge": 0.019,
+            "market_prob": 0.231,
+            "edge": 0.018,
             "market_basis": "book"
           },
           "recommendation": {
@@ -13832,16 +13832,16 @@
           "draw": "9",
           "odds_str": "5/1",
           "odds_dec": 6.0,
-          "best_odds_dec": 6.5,
+          "best_odds_dec": 5.0,
           "best_odds_book": "Paddy Power",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 6.0,
-            "Paddy Power": 6.5,
-            "Sky Bet v2": 5.5
+            "Betfair Sportsbook": 4.5,
+            "Paddy Power": 5.0,
+            "Sky Bet v2": 4.33
           },
-          "consensus_odds_dec": 5.97,
-          "book_spread": 1.182,
+          "consensus_odds_dec": 4.59,
+          "book_spread": 1.155,
           "silk_url": "20261210cfc183002.png",
           "score": 50.0,
           "components": {
@@ -13851,174 +13851,6 @@
             "jockey": 56.5,
             "trainer": 69.9,
             "weight": 0.0,
-            "absence_pen": 0.0,
-            "going_factor": 1.0,
-            "distance": 50.0,
-            "distance_meta": {
-              "n": 0
-            },
-            "freshness": 50.0,
-            "last_ran_days": null,
-            "timeform": 60.0,
-            "timeform_stars": 3,
-            "class_or": 50.0,
-            "official_rating": null
-          },
-          "value": {
-            "model_prob": 0.123,
-            "market_prob": 0.124,
-            "edge": -0.001,
-            "market_basis": "book"
-          },
-          "recommendation": {
-            "type": "Skip",
-            "confidence": 20,
-            "label": "Skip",
-            "reasoning": "moderate form"
-          }
-        },
-        {
-          "horse": "Mac's Pride",
-          "country": "GB",
-          "jockey": "Finley Marsh",
-          "trainer": "R Hughes",
-          "form": "",
-          "age": "2",
-          "weight": "9-7",
-          "draw": "10",
-          "odds_str": "14/1",
-          "odds_dec": 15.0,
-          "best_odds_dec": 13.0,
-          "best_odds_book": "Betfair Sportsbook",
-          "priced_books": 3,
-          "book_odds": {
-            "Betfair Sportsbook": 13.0,
-            "Paddy Power": 13.0,
-            "Sky Bet v2": 12.0
-          },
-          "consensus_odds_dec": 12.65,
-          "book_spread": 1.083,
-          "silk_url": "20261210cfc183004.png",
-          "score": 50.0,
-          "components": {
-            "odds_value": 16.0,
-            "recent_form": 40.0,
-            "consistency": 0,
-            "jockey": 45.7,
-            "trainer": 51.1,
-            "weight": 0.0,
-            "absence_pen": 0.0,
-            "going_factor": 1.0,
-            "distance": 50.0,
-            "distance_meta": {
-              "n": 0
-            },
-            "freshness": 50.0,
-            "last_ran_days": null,
-            "timeform": 60.0,
-            "timeform_stars": 3,
-            "class_or": 50.0,
-            "official_rating": null
-          },
-          "value": {
-            "model_prob": 0.056,
-            "market_prob": 0.062,
-            "edge": -0.006,
-            "market_basis": "book"
-          },
-          "recommendation": {
-            "type": "Skip",
-            "confidence": 20,
-            "label": "Skip",
-            "reasoning": "moderate form"
-          }
-        },
-        {
-          "horse": "Pride's King",
-          "country": "GB",
-          "jockey": "Marco Ghiani",
-          "trainer": "M Botti",
-          "form": "",
-          "age": "2",
-          "weight": "9-7",
-          "draw": "6",
-          "odds_str": "14/1",
-          "odds_dec": 15.0,
-          "best_odds_dec": 4.33,
-          "best_odds_book": "Paddy Power",
-          "priced_books": 3,
-          "book_odds": {
-            "Betfair Sportsbook": 4.0,
-            "Paddy Power": 4.33,
-            "Sky Bet v2": 4.0
-          },
-          "consensus_odds_dec": 4.1,
-          "book_spread": 1.083,
-          "silk_url": "20261210cfc183005.png",
-          "score": 50.0,
-          "components": {
-            "odds_value": 16.0,
-            "recent_form": 40.0,
-            "consistency": 0,
-            "jockey": 69.2,
-            "trainer": 79.4,
-            "weight": 0.0,
-            "absence_pen": 0.0,
-            "going_factor": 1.0,
-            "distance": 50.0,
-            "distance_meta": {
-              "n": 0
-            },
-            "freshness": 50.0,
-            "last_ran_days": null,
-            "timeform": 60.0,
-            "timeform_stars": 3,
-            "class_or": 50.0,
-            "official_rating": null
-          },
-          "value": {
-            "model_prob": 0.195,
-            "market_prob": 0.186,
-            "edge": 0.009,
-            "market_basis": "book"
-          },
-          "recommendation": {
-            "type": "Skip",
-            "confidence": 20,
-            "label": "Skip",
-            "reasoning": "moderate form"
-          }
-        },
-        {
-          "horse": "The Joy Of Sax",
-          "country": "GB",
-          "jockey": "Rowan Scott",
-          "trainer": "C Johnston",
-          "form": "",
-          "age": "2",
-          "weight": "9-4",
-          "draw": "2",
-          "odds_str": "7/1",
-          "odds_dec": 8.0,
-          "best_odds_dec": 5.0,
-          "best_odds_book": "Betfair Sportsbook",
-          "priced_books": 3,
-          "book_odds": {
-            "Betfair Sportsbook": 5.0,
-            "Paddy Power": 5.0,
-            "Sky Bet v2": 4.33
-          },
-          "consensus_odds_dec": 4.75,
-          "book_spread": 1.155,
-          "silk_url": "20261210cfc183009.png",
-          "score": 50.0,
-          "components": {
-            "odds_value": 39.8,
-            "recent_form": 40.0,
-            "consistency": 0,
-            "jockey": 61.2,
-            "trainer": 48.1,
-            "weight": 37.5,
             "absence_pen": 0.0,
             "going_factor": 1.0,
             "distance": 50.0,
@@ -14046,6 +13878,174 @@
           }
         },
         {
+          "horse": "Mac's Pride",
+          "country": "GB",
+          "jockey": "Finley Marsh",
+          "trainer": "R Hughes",
+          "form": "",
+          "age": "2",
+          "weight": "9-7",
+          "draw": "10",
+          "odds_str": "14/1",
+          "odds_dec": 15.0,
+          "best_odds_dec": 12.0,
+          "best_odds_book": "Betfair Sportsbook",
+          "priced_books": 3,
+          "book_odds": {
+            "Betfair Sportsbook": 12.0,
+            "Paddy Power": 12.0,
+            "Sky Bet v2": 11.0
+          },
+          "consensus_odds_dec": 11.65,
+          "book_spread": 1.091,
+          "silk_url": "20261210cfc183004.png",
+          "score": 50.0,
+          "components": {
+            "odds_value": 16.0,
+            "recent_form": 40.0,
+            "consistency": 0,
+            "jockey": 45.7,
+            "trainer": 51.1,
+            "weight": 0.0,
+            "absence_pen": 0.0,
+            "going_factor": 1.0,
+            "distance": 50.0,
+            "distance_meta": {
+              "n": 0
+            },
+            "freshness": 50.0,
+            "last_ran_days": null,
+            "timeform": 60.0,
+            "timeform_stars": 3,
+            "class_or": 50.0,
+            "official_rating": null
+          },
+          "value": {
+            "model_prob": 0.061,
+            "market_prob": 0.067,
+            "edge": -0.006,
+            "market_basis": "book"
+          },
+          "recommendation": {
+            "type": "Skip",
+            "confidence": 20,
+            "label": "Skip",
+            "reasoning": "moderate form"
+          }
+        },
+        {
+          "horse": "Pride's King",
+          "country": "GB",
+          "jockey": "Marco Ghiani",
+          "trainer": "M Botti",
+          "form": "",
+          "age": "2",
+          "weight": "9-7",
+          "draw": "6",
+          "odds_str": "14/1",
+          "odds_dec": 15.0,
+          "best_odds_dec": 4.5,
+          "best_odds_book": "Paddy Power",
+          "priced_books": 3,
+          "book_odds": {
+            "Betfair Sportsbook": 4.33,
+            "Paddy Power": 4.5,
+            "Sky Bet v2": 4.33
+          },
+          "consensus_odds_dec": 4.39,
+          "book_spread": 1.039,
+          "silk_url": "20261210cfc183005.png",
+          "score": 50.0,
+          "components": {
+            "odds_value": 16.0,
+            "recent_form": 40.0,
+            "consistency": 0,
+            "jockey": 69.2,
+            "trainer": 79.4,
+            "weight": 0.0,
+            "absence_pen": 0.0,
+            "going_factor": 1.0,
+            "distance": 50.0,
+            "distance_meta": {
+              "n": 0
+            },
+            "freshness": 50.0,
+            "last_ran_days": null,
+            "timeform": 60.0,
+            "timeform_stars": 3,
+            "class_or": 50.0,
+            "official_rating": null
+          },
+          "value": {
+            "model_prob": 0.187,
+            "market_prob": 0.179,
+            "edge": 0.007,
+            "market_basis": "book"
+          },
+          "recommendation": {
+            "type": "Skip",
+            "confidence": 20,
+            "label": "Skip",
+            "reasoning": "moderate form"
+          }
+        },
+        {
+          "horse": "The Joy Of Sax",
+          "country": "GB",
+          "jockey": "Rowan Scott",
+          "trainer": "C Johnston",
+          "form": "",
+          "age": "2",
+          "weight": "9-4",
+          "draw": "2",
+          "odds_str": "7/1",
+          "odds_dec": 8.0,
+          "best_odds_dec": 5.5,
+          "best_odds_book": "Betfair Sportsbook",
+          "priced_books": 3,
+          "book_odds": {
+            "Betfair Sportsbook": 5.5,
+            "Paddy Power": 5.5,
+            "Sky Bet v2": 4.5
+          },
+          "consensus_odds_dec": 5.12,
+          "book_spread": 1.222,
+          "silk_url": "20261210cfc183009.png",
+          "score": 50.0,
+          "components": {
+            "odds_value": 39.8,
+            "recent_form": 40.0,
+            "consistency": 0,
+            "jockey": 61.2,
+            "trainer": 48.1,
+            "weight": 37.5,
+            "absence_pen": 0.0,
+            "going_factor": 1.0,
+            "distance": 50.0,
+            "distance_meta": {
+              "n": 0
+            },
+            "freshness": 50.0,
+            "last_ran_days": null,
+            "timeform": 60.0,
+            "timeform_stars": 3,
+            "class_or": 50.0,
+            "official_rating": null
+          },
+          "value": {
+            "model_prob": 0.148,
+            "market_prob": 0.147,
+            "edge": 0.002,
+            "market_basis": "book"
+          },
+          "recommendation": {
+            "type": "Skip",
+            "confidence": 20,
+            "label": "Skip",
+            "reasoning": "moderate form"
+          }
+        },
+        {
           "horse": "Perfect Pairs",
           "country": "GB",
           "jockey": "Callum Hutchinson",
@@ -14056,16 +14056,16 @@
           "draw": "11",
           "odds_str": "4/1",
           "odds_dec": 5.0,
-          "best_odds_dec": 7.5,
+          "best_odds_dec": 8.5,
           "best_odds_book": "Paddy Power",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 7.0,
-            "Paddy Power": 7.5,
-            "Sky Bet v2": 6.5
+            "Betfair Sportsbook": 8.0,
+            "Paddy Power": 8.5,
+            "Sky Bet v2": 7.5
           },
-          "consensus_odds_dec": 6.98,
-          "book_spread": 1.154,
+          "consensus_odds_dec": 7.98,
+          "book_spread": 1.133,
           "silk_url": "20261210cfc183008.png",
           "score": 47.5,
           "components": {
@@ -14091,9 +14091,9 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.104,
-            "market_prob": 0.107,
-            "edge": -0.003,
+            "model_prob": 0.09,
+            "market_prob": 0.095,
+            "edge": -0.005,
             "market_basis": "book"
           },
           "recommendation": {
@@ -14114,16 +14114,16 @@
           "draw": "7",
           "odds_str": "25/1",
           "odds_dec": 26.0,
-          "best_odds_dec": 29.0,
+          "best_odds_dec": 26.0,
           "best_odds_book": "Betfair Sportsbook",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 29.0,
-            "Paddy Power": 29.0,
-            "Sky Bet v2": 26.0
+            "Betfair Sportsbook": 26.0,
+            "Paddy Power": 26.0,
+            "Sky Bet v2": 23.0
           },
-          "consensus_odds_dec": 27.93,
-          "book_spread": 1.115,
+          "consensus_odds_dec": 24.92,
+          "book_spread": 1.13,
           "silk_url": "20261210cfc183007.png",
           "score": 39.8,
           "components": {
@@ -14149,8 +14149,8 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.022,
-            "market_prob": 0.028,
+            "model_prob": 0.025,
+            "market_prob": 0.031,
             "edge": -0.006,
             "market_basis": "book"
           },
@@ -14172,16 +14172,16 @@
           "draw": "4",
           "odds_str": "16/1",
           "odds_dec": 17.0,
-          "best_odds_dec": 12.0,
+          "best_odds_dec": 13.0,
           "best_odds_book": "Paddy Power",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 11.0,
-            "Paddy Power": 12.0,
-            "Sky Bet v2": 10.0
+            "Betfair Sportsbook": 12.0,
+            "Paddy Power": 13.0,
+            "Sky Bet v2": 11.0
           },
-          "consensus_odds_dec": 10.94,
-          "book_spread": 1.2,
+          "consensus_odds_dec": 11.94,
+          "book_spread": 1.182,
           "silk_url": "20261210cfc183001.png",
           "score": 38.4,
           "components": {
@@ -14207,9 +14207,9 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.061,
-            "market_prob": 0.067,
-            "edge": -0.006,
+            "model_prob": 0.056,
+            "market_prob": 0.062,
+            "edge": -0.007,
             "market_basis": "book"
           },
           "recommendation": {
@@ -14346,16 +14346,16 @@
           "draw": "3",
           "odds_str": "16/1",
           "odds_dec": 17.0,
-          "best_odds_dec": 34.0,
+          "best_odds_dec": 51.0,
           "best_odds_book": "Betfair Sportsbook",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 34.0,
-            "Paddy Power": 34.0,
-            "Sky Bet v2": 29.0
+            "Betfair Sportsbook": 51.0,
+            "Paddy Power": 51.0,
+            "Sky Bet v2": 41.0
           },
-          "consensus_odds_dec": 32.15,
-          "book_spread": 1.172,
+          "consensus_odds_dec": 47.17,
+          "book_spread": 1.244,
           "silk_url": "20261210cfc183010.png",
           "score": 32.4,
           "components": {
@@ -14381,9 +14381,9 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.019,
-            "market_prob": 0.024,
-            "edge": -0.005,
+            "model_prob": 0.012,
+            "market_prob": 0.016,
+            "edge": -0.004,
             "market_basis": "book"
           },
           "recommendation": {
