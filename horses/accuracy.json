@@ -9790,5 +9790,82 @@
       }
     },
     "races": []
+  },
+  {
+    "date": "2026-12-09",
+    "summary": {
+      "overall_pct": 100.0,
+      "win_pct": 100.0,
+      "ew_pct": null,
+      "win_correct": 1,
+      "win_total": 1,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": 36.0,
+      "win_roi": 36.0,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 1.0,
+        "win_ret": 1.36,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 1,
+        "sp": 0
+      },
+      "roi_forecast": {
+        "stake": 1.0,
+        "ret": 1.57
+      },
+      "fav": {
+        "stake": 1.0,
+        "ret": 1.36,
+        "wins": 1
+      },
+      "top_pick": {
+        "wins": 9,
+        "total": 34,
+        "stake": 34.0,
+        "ret": 23.97,
+        "roi": -29.5
+      }
+    },
+    "races": [
+      {
+        "course": "Leicester",
+        "time": "14:15",
+        "race_name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+        "date": "2026-12-09",
+        "winner": "Nobody Told Me",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 1.3,
+            "horse": "Nobody Told Me",
+            "score": 73.2,
+            "odds": "4/7",
+            "label": "Strong Win Bet",
+            "best_odds": 1.36,
+            "primary": true,
+            "settle_odds": 1.36,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Nobody Told Me"
+      }
+    ]
   }
 ]
