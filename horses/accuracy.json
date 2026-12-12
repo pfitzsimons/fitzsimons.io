@@ -9918,5 +9918,81 @@
       }
     },
     "races": []
+  },
+  {
+    "date": "2026-12-11",
+    "summary": {
+      "overall_pct": 100.0,
+      "win_pct": 100.0,
+      "ew_pct": null,
+      "win_correct": 1,
+      "win_total": 1,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": 73.0,
+      "win_roi": 73.0,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 1.0,
+        "win_ret": 1.73,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 0,
+        "sp": 1
+      },
+      "roi_forecast": {
+        "stake": 1.0,
+        "ret": 1.29
+      },
+      "fav": {
+        "stake": 1.0,
+        "ret": 1.73,
+        "wins": 1
+      },
+      "top_pick": {
+        "wins": 13,
+        "total": 35,
+        "stake": 35.0,
+        "ret": 35.09,
+        "roi": 0.3
+      }
+    },
+    "races": [
+      {
+        "course": "Doncaster",
+        "time": "14:35",
+        "race_name": "Polypipe Building Products Handicap Hurdle",
+        "date": "2026-12-11",
+        "winner": "Nobody Told Me",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 1.73,
+            "horse": "Nobody Told Me",
+            "score": 73.5,
+            "odds": "2/7",
+            "label": "Strong Win Bet",
+            "primary": true,
+            "settle_odds": 1.73,
+            "settle_basis": "sp"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Nobody Told Me"
+      }
+    ]
   }
 ]
