@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T13:41:28.122190Z",
+  "generated_at": "2026-12-15T14:01:30.662974Z",
   "races": [
     {
       "id": "wolverhampton-954111",
@@ -26,15 +26,15 @@
           "draw": "2",
           "odds_str": "11/4",
           "odds_dec": 3.75,
-          "best_odds_dec": 4.5,
+          "best_odds_dec": 4.33,
           "best_odds_book": "Betfair Sportsbook",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 4.5,
-            "Paddy Power": 4.5,
-            "Sky Bet v2": 4.5
+            "Betfair Sportsbook": 4.33,
+            "Paddy Power": 4.33,
+            "Sky Bet v2": 4.33
           },
-          "consensus_odds_dec": 4.5,
+          "consensus_odds_dec": 4.33,
           "book_spread": 1.0,
           "silk_url": "20261215wol163004.png",
           "score": 53.9,
@@ -61,9 +61,9 @@
             "official_rating": 70
           },
           "value": {
-            "model_prob": 0.196,
-            "market_prob": 0.193,
-            "edge": 0.004,
+            "model_prob": 0.205,
+            "market_prob": 0.2,
+            "edge": 0.005,
             "market_basis": "book"
           },
           "recommendation": {
@@ -120,7 +120,7 @@
           },
           "value": {
             "model_prob": 0.261,
-            "market_prob": 0.248,
+            "market_prob": 0.247,
             "edge": 0.014,
             "market_basis": "book"
           },
@@ -179,7 +179,7 @@
           "value": {
             "model_prob": 0.174,
             "market_prob": 0.173,
-            "edge": 0.001,
+            "edge": 0.0,
             "market_basis": "book"
           },
           "recommendation": {
@@ -236,8 +236,8 @@
           },
           "value": {
             "model_prob": 0.196,
-            "market_prob": 0.193,
-            "edge": 0.004,
+            "market_prob": 0.192,
+            "edge": 0.003,
             "market_basis": "book"
           },
           "recommendation": {
@@ -258,16 +258,16 @@
           "draw": "6",
           "odds_str": "8/1",
           "odds_dec": 9.0,
-          "best_odds_dec": 11.0,
+          "best_odds_dec": 12.0,
           "best_odds_book": "Betfair Sportsbook",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 11.0,
-            "Paddy Power": 11.0,
-            "Sky Bet v2": 9.0
+            "Betfair Sportsbook": 12.0,
+            "Paddy Power": 12.0,
+            "Sky Bet v2": 10.0
           },
-          "consensus_odds_dec": 10.24,
-          "book_spread": 1.222,
+          "consensus_odds_dec": 11.25,
+          "book_spread": 1.2,
           "silk_url": "20261215wol163008.png",
           "score": 35.4,
           "components": {
@@ -293,8 +293,8 @@
             "official_rating": 66
           },
           "value": {
-            "model_prob": 0.071,
-            "market_prob": 0.079,
+            "model_prob": 0.064,
+            "market_prob": 0.072,
             "edge": -0.008,
             "market_basis": "book"
           },
@@ -409,7 +409,7 @@
             "official_rating": 75
           },
           "value": {
-            "model_prob": 0.084,
+            "model_prob": 0.083,
             "market_prob": 0.091,
             "edge": -0.008,
             "market_basis": "book"
@@ -1163,9 +1163,9 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.529,
-            "market_prob": 0.48,
-            "edge": 0.05,
+            "model_prob": 0.519,
+            "market_prob": 0.471,
+            "edge": 0.048,
             "market_basis": "book"
           },
           "recommendation": {
@@ -1221,8 +1221,8 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.141,
-            "market_prob": 0.151,
+            "model_prob": 0.138,
+            "market_prob": 0.148,
             "edge": -0.01,
             "market_basis": "book"
           },
@@ -1277,8 +1277,8 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.086,
-            "market_prob": 0.098,
+            "model_prob": 0.084,
+            "market_prob": 0.096,
             "edge": -0.012,
             "market_basis": "book"
           },
@@ -1300,16 +1300,16 @@
           "draw": "5",
           "odds_str": "11/4",
           "odds_dec": 3.75,
-          "best_odds_dec": 5.0,
+          "best_odds_dec": 4.5,
           "best_odds_book": "Paddy Power",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 4.5,
-            "Paddy Power": 5.0,
-            "Sky Bet v2": 5.0
+            "Betfair Sportsbook": 4.33,
+            "Paddy Power": 4.5,
+            "Sky Bet v2": 4.5
           },
-          "consensus_odds_dec": 4.82,
-          "book_spread": 1.111,
+          "consensus_odds_dec": 4.44,
+          "book_spread": 1.039,
           "silk_url": "20261215wol173008.png",
           "score": 49.3,
           "components": {
@@ -1335,9 +1335,9 @@
             "official_rating": 73
           },
           "value": {
-            "model_prob": 0.157,
-            "market_prob": 0.166,
-            "edge": -0.008,
+            "model_prob": 0.174,
+            "market_prob": 0.181,
+            "edge": -0.007,
             "market_basis": "book"
           },
           "recommendation": {
@@ -1393,8 +1393,8 @@
             "official_rating": null
           },
           "value": {
-            "model_prob": 0.071,
-            "market_prob": 0.083,
+            "model_prob": 0.07,
+            "market_prob": 0.081,
             "edge": -0.012,
             "market_basis": "book"
           },
@@ -5075,8 +5075,8 @@
             "official_rating": 49
           },
           "value": {
-            "model_prob": 0.48,
-            "market_prob": 0.423,
+            "model_prob": 0.479,
+            "market_prob": 0.422,
             "edge": 0.057,
             "market_basis": "book"
           },
@@ -5134,7 +5134,7 @@
           },
           "value": {
             "model_prob": 0.106,
-            "market_prob": 0.113,
+            "market_prob": 0.112,
             "edge": -0.007,
             "market_basis": "book"
           },
@@ -5191,7 +5191,7 @@
             "official_rating": 59
           },
           "value": {
-            "model_prob": 0.137,
+            "model_prob": 0.136,
             "market_prob": 0.141,
             "edge": -0.004,
             "market_basis": "book"
@@ -5388,16 +5388,16 @@
           "draw": "8",
           "odds_str": "25/1",
           "odds_dec": 26.0,
-          "best_odds_dec": 101.0,
+          "best_odds_dec": 81.0,
           "best_odds_book": "Paddy Power",
           "priced_books": 3,
           "book_odds": {
-            "Betfair Sportsbook": 91.0,
-            "Paddy Power": 101.0,
-            "Sky Bet v2": 67.0
+            "Betfair Sportsbook": 71.0,
+            "Paddy Power": 81.0,
+            "Sky Bet v2": 51.0
           },
-          "consensus_odds_dec": 83.76,
-          "book_spread": 1.507,
+          "consensus_odds_dec": 65.16,
+          "book_spread": 1.588,
           "silk_url": "20261215wol203006.png",
           "score": 33.3,
           "components": {
@@ -5423,8 +5423,8 @@
             "official_rating": 55
           },
           "value": {
-            "model_prob": 0.005,
-            "market_prob": 0.008,
+            "model_prob": 0.007,
+            "market_prob": 0.01,
             "edge": -0.003,
             "market_basis": "book"
           },
@@ -5482,7 +5482,7 @@
           },
           "value": {
             "model_prob": 0.106,
-            "market_prob": 0.113,
+            "market_prob": 0.112,
             "edge": -0.007,
             "market_basis": "book"
           },
