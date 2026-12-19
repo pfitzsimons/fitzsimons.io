@@ -664,6 +664,8 @@
         📌 Accuracy is graded on <strong>start-of-day</strong> predictions (the first
         scrape, ~07:00 UK). The live card updates through the day — odds, non-runners,
         going — but graded accuracy deliberately does not, to keep it honest and leak-free.
+        The one exception is <strong>At the off</strong>, which grades the Top Pick as it stood
+        at each race's last update before the off.
       </div>
       <div class="acc-summary" id="acc-summary"></div>
       <div id="acc-price-note"></div>
@@ -1102,7 +1104,9 @@ function verdictLine(runner) {
 /* Top Pick: the runner the model makes most likely to win (value.model_prob,
    market-anchored — scrape_races.py ANCHOR_COEFS), in a race with no Win Bet.
    With morning bookmaker prices that's the best-priced favourite, which won
-   34.1% of races walk-forward vs 26.2% for the top score. Falls back to the
+   34.1% of races walk-forward vs 26.2% for the top score. Out of sample
+   (19 Oct–18 Dec) it won 32.9% from the morning card and 35.2% as shown at
+   the off, when the page has re-priced it (accuracy tab, "At the off"). Falls back to the
    top score for older cards without model_prob. Not a bet. */
 function topPick(race) {
   const active = race.runners.filter(r => !r.non_runner);
@@ -1487,11 +1491,15 @@ function renderAccuracy(log) {
   // Top Pick (not a bet) is graded in races without a Strong Win Bet, so
   // count it over every day, including days with no bet.
   let tpWins=0, tpTotal=0, tpStake=0, tpRet=0, tpSince=null;
+  let tcWins=0, tcTotal=0, tcStake=0, tcRet=0;
   for (const d of log) {
     const t = d.summary.top_pick;
     if (!t) continue;
     tpSince = tpSince || d.date;
     tpWins += t.wins||0; tpTotal += t.total||0; tpStake += t.stake||0; tpRet += t.ret||0;
+    // The same Top Pick as shown at the off (last pre-off scrape's prices).
+    const c = d.summary.top_pick_close;
+    if (c) { tcWins += c.wins||0; tcTotal += c.total||0; tcStake += c.stake||0; tcRet += c.ret||0; }
   }
   // Only show days where a prediction actually fired — a day with no Win
   // and no EW pick has nothing to grade (races is empty in that case too).
@@ -1538,17 +1546,22 @@ function renderAccuracy(log) {
     ${stat('Each Way',ewPct,      `${totEWC}/${totEW}`)}
     ${roiStat('ROI', roiPct, `£1 flat · ${Math.round(stake)} bets`)}
     ${roiStat('Favourite', favPct, `${Math.round(favStake)} same races`)}
-    ${stat('Top Pick', tpTotal ? Math.round(tpWins/tpTotal*100) : null, `${tpWins}/${tpTotal} won · not a bet`, false, true)}
+    ${stat('Top Pick', tpTotal ? Math.round(tpWins/tpTotal*100) : null, `${tpWins}/${tpTotal} won · morning`, false, true)}
+    ${tcTotal ? stat('At the off', Math.round(tcWins/tcTotal*100), `${tcWins}/${tcTotal} won · Top Pick`, false, true) : ''}
     ${stat('Days', log.length, `since ${since}`, true)}`;
   document.getElementById('acc-price-note').innerHTML =
     `💷 ROI is settled at the <strong>best bookmaker price</strong> in the morning scrape,
     or the starting price where none was captured. <strong>Favourite</strong> is what
-    £1 to win on the morning favourite returned in the same races.
+    £1 to win on the morning favourite (shortest bookmaker price) returned in the same races.
     <strong>Top Pick</strong> is how often the site's Top Pick won in races without a
     Strong Win Bet${tpSince ? ` since ${new Date(tpSince + 'T12:00:00')
-      .toLocaleDateString('en-GB', {day:'numeric', month:'short'})}` : ' (graded from 19 Oct)'}
-    — it is not a recommended bet${tpStake ? `; £1 on each would have returned
+      .toLocaleDateString('en-GB', {day:'numeric', month:'short'})}` : ' (graded from 19 Oct)'},
+    as picked from the morning card — it is not a recommended bet${tpStake ? `; £1 on each would have returned
     ${(() => { const p = pct(tpStake, tpRet); return (p > 0 ? '+' : '') + p; })()}%` : ''}.` +
+    (tcTotal ? ` Prices firm up through the day and the Top Pick follows them, so
+    <strong>At the off</strong> grades the Top Pick as the page showed it at each race's
+    last update before the off${tcStake ? `: £1 on each, at that update's price, would have returned
+    ${(() => { const p = pct(tcStake, tcRet); return (p > 0 ? '+' : '') + p; })()}%` : ''}.` : '') +
     (fcPct != null ? ` At the overnight forecast price the site used to settle at,
     ROI would read ${fcPct > 0 ? '+' : ''}${fcPct}% — flattering, because that price
     runs long on winners.` : '');

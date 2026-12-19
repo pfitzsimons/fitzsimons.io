@@ -17,6 +17,10 @@ Guards the accuracy/ROI settlement rules, without touching the network:
      Bet) is graded as a non-bet line, only from TOP_PICK_SINCE.
   7. The scraper captures every book's price (book_odds), a consensus price
      and the best/worst spread, without changing best_odds_dec.
+  8. The favourite baseline uses the morning book price when the whole
+     field has one, else the overnight forecast.
+  9. The Top Pick at the off is graded from the close archive
+     (history/close_<date>.json), which the scraper rewrites every run.
 
 Run: python3 scripts/test_settlement.py
 """
@@ -25,7 +29,7 @@ import json
 import os
 import sys
 import tempfile
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fetch_results as fr
@@ -314,9 +318,91 @@ def test_book_price_list():
     assert s.book_price_list({"bookmakerOdds": [{"bookmakerName": "X", "decimalOdds": "-"}]}) == empty
 
 
+def test_book_favourite():
+    # Forecast favourite "Fc" (2.0) isn't the book favourite "Bk" (2.2 vs 2.5):
+    # with a full set of book prices the baseline backs the book favourite.
+    preds = {"date": "2026-11-01", "races": [
+        race("Ayr", "14:00", [
+            pred_runner("Pick", 6.0, book=5.0, rec="Win", label="Strong Win Bet"),
+            pred_runner("Fc", 2.0, book=2.5),
+            pred_runner("Bk", 3.0, book=2.2)]),
+        # One runner lacks a book price: back the forecast favourite.
+        race("Ayr", "15:00", [
+            pred_runner("Pick", 6.0, book=5.0, rec="Win", label="Strong Win Bet"),
+            pred_runner("Fc", 2.0),
+            pred_runner("Bk", 3.0, book=2.2)]),
+    ]}
+    results = [
+        result("Ayr", "14:00", [res_runner("Bk", 1, "6/5"), res_runner("Fc", 2, "6/4"),
+                                res_runner("Pick", 3, "5/1")]),
+        result("Ayr", "15:00", [res_runner("Bk", 1, "6/5"), res_runner("Fc", 2, "6/4"),
+                                res_runner("Pick", 3, "5/1")]),
+    ]
+    rep = fr.compare_predictions_to_results(preds, results)
+    assert [r.get("favourite") for r in rep["races"]] == ["Bk", "Fc"], rep["races"]
+    assert rep["summary"]["fav"] == {"stake": 2.0, "ret": 2.2, "wins": 1}, rep["summary"]["fav"]
+
+
+def test_top_pick_close():
+    def tp(name, forecast, prob, book=None, non_runner=False):
+        r = pred_runner(name, forecast, book=book, non_runner=non_runner)
+        r["value"] = {"model_prob": prob, "market_prob": prob, "edge": 0.0}
+        r["score"], r["components"] = 50.0, {"jockey": 60}
+        return r
+
+    morning = {"date": fr.TOP_PICK_SINCE, "races": [
+        dict(race("York", "14:00", [tp("A", 2.0, 0.50, book=2.2), tp("B", 3.0, 0.35, book=3.2)]),
+             id="york-1"),
+        dict(race("York", "15:00", [tp("C", 2.0, 0.50, book=2.2), tp("D", 3.0, 0.35, book=3.2)]),
+             id="york-2"),
+    ]}
+    # By the off B has shortened past A, and C was withdrawn.
+    live = {"date": fr.TOP_PICK_SINCE, "generated_at": "x", "races": [
+        dict(race("York", "14:00", [tp("A", 2.0, 0.35, book=3.0), tp("B", 3.0, 0.55, book=1.8)]),
+             id="york-1"),
+        dict(race("York", "15:00", [tp("C", 2.0, 0.50, book=2.2, non_runner=True),
+                                    tp("D", 3.0, 0.90, book=1.5)]), id="york-2"),
+    ]}
+    close = fr.close_snapshot(live)
+    # Slim: no scoring detail, but everything top_pick / grade_to_win read.
+    r0 = close["races"][0]["runners"][1]
+    assert r0 == {"horse": "B", "best_odds_dec": 1.8, "value": {"model_prob": 0.55},
+                  "recommendation": {"type": "Skip"}}, r0
+    assert close["races"][1]["runners"][0].get("non_runner") is True
+
+    results = [
+        result("York", "14:00", [res_runner("B", 1, "4/5"), res_runner("A", 2, "2/1")]),
+        result("York", "15:00", [res_runner("D", 1, "1/2"),
+                                 res_runner("C", 0, "", status="non_runner")]),
+    ]
+    s_ = fr.compare_predictions_to_results(morning, results, close)["summary"]
+    # Morning: A loses, C is a late non-runner (void).
+    assert s_["top_pick"] == {"wins": 0, "total": 1, "stake": 1.0, "ret": 0.0, "roi": -100.0}
+    # At the off: B wins at 1.8 and D wins at 1.5, settled at the close price.
+    assert s_["top_pick_close"] == {"wins": 2, "total": 2, "stake": 2.0, "ret": 3.3, "roi": 65.0}, \
+        s_["top_pick_close"]
+    # No close archive, no line.
+    assert "top_pick_close" not in fr.compare_predictions_to_results(morning, results)["summary"]
+
+    # The scraper writes the close archive every run; --rebuild picks it up.
+    with tempfile.TemporaryDirectory() as out:
+        s.persist_scrape(out, fr.TOP_PICK_SINCE, live["races"],
+                         now_local=datetime(2026, 10, 19, 9, 0, tzinfo=s.UK_IRE_TZ))
+        hist = os.path.join(out, "history")
+        written = json.load(open(os.path.join(hist, f"close_{fr.TOP_PICK_SINCE}.json")))
+        assert written["races"] == close["races"]
+        json.dump(morning, open(os.path.join(hist, f"races_{fr.TOP_PICK_SINCE}.json"), "w"))
+        json.dump({"date": fr.TOP_PICK_SINCE, "races": results},
+                  open(os.path.join(hist, f"results_full_{fr.TOP_PICK_SINCE}.json"), "w"))
+        fr.rebuild_accuracy_log(out)
+        log = json.load(open(os.path.join(out, "accuracy.json")))
+        assert log[0]["summary"]["top_pick_close"]["wins"] == 2
+
+
 def main():
     tests = [test_prices, test_matching, test_day_report, test_top_pick, test_backtest_settlement,
-             test_derived_log, test_market_readout, test_anchored_model_prob, test_book_price_list]
+             test_derived_log, test_market_readout, test_anchored_model_prob, test_book_price_list,
+             test_book_favourite, test_top_pick_close]
     # fetch_results logs progress to stderr; keep the test output clean.
     real_log = fr.log
     fr.log = lambda msg: None
@@ -326,7 +412,8 @@ def main():
     finally:
         fr.log = real_log
     print(f"PASS — {len(tests)} settlement checks: bettable prices, exact-name matching, "
-          f"favourite baseline, top pick, derived accuracy log, market readout, anchored model prob, book price list")
+          f"favourite baseline, top pick, derived accuracy log, market readout, anchored model prob, book price list, book favourite, "
+          f"top pick at the off")
 
 
 if __name__ == "__main__":

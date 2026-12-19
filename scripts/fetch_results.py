@@ -475,18 +475,25 @@ def bet_pnl(rec_type: str, outcome: str, odds_dec) -> tuple | None:
 def favourite_bet(pred_race: dict, result: dict | None) -> tuple | None:
     """(stake, return, horse) for £1 to win on the morning favourite.
 
-    The favourite is the shortest forecast price among runners not already
-    withdrawn at the start-of-day scrape — known before the off, so this is
-    a fair baseline. Settled like our own picks (settle_price). None when
-    the race has no result or the favourite didn't run / can't be priced.
+    The favourite is the shortest morning best bookmaker price among runners
+    not already withdrawn at the start-of-day scrape, when every one of them
+    has a book price (the same rule as scrape_races.market_basis); otherwise
+    the shortest overnight forecast price. Known before the off, so this is
+    a fair baseline. The book favourite is the stronger baseline: in the
+    2026-10-19..12-18 holdout it won 33.0% at −13.7% ROI, against 28.6% at
+    −20.6% for the forecast favourite. Settled like our own picks
+    (settle_price). None when the race has no result or the favourite didn't
+    run / can't be priced.
     """
     if result is None:
         return None
-    field = [r for r in pred_race.get('runners', [])
-             if not r.get('non_runner') and (r.get('odds_dec') or 0) > 1]
+    active = [r for r in pred_race.get('runners', []) if not r.get('non_runner')]
+    key = 'best_odds_dec' if active and all((r.get('best_odds_dec') or 0) > 1 for r in active) \
+          else 'odds_dec'
+    field = [r for r in active if (r.get(key) or 0) > 1]
     if not field:
         return None
-    runner = min(field, key=lambda r: r['odds_dec'])
+    runner = min(field, key=lambda r: r[key])
     graded = grade_to_win(runner, result)
     if graded is None or graded[1] is None:
         return None
@@ -524,7 +531,40 @@ def top_pick(pred_race: dict) -> dict | None:
     return active[probs.index(max(probs))]
 
 
-def compare_predictions_to_results(predictions: dict, results: list) -> dict:
+def close_races_by_key(close: dict | None) -> dict:
+    """Index a close archive's races by id and by (course, time)."""
+    idx = {}
+    for r in (close or {}).get('races', []):
+        if r.get('id'):
+            idx[r['id']] = r
+        idx[(normalise_name(r.get('course', '')), r.get('time', ''))] = r
+    return idx
+
+
+def close_snapshot(races_data: dict) -> dict:
+    """Slim copy of the live races.json: each race as it stood at its last
+    scrape before the off (merge_live_races freezes a race once it starts).
+    Keeps only what grading the Top Pick at the off needs, in the same shape
+    as a prediction runner so top_pick() and grade_to_win() read it as is."""
+    races = []
+    for r in races_data.get('races', []):
+        runners = []
+        for x in r.get('runners', []):
+            y = {'horse': x.get('horse', ''),
+                 'best_odds_dec': x.get('best_odds_dec'),
+                 'value': {'model_prob': (x.get('value') or {}).get('model_prob')},
+                 'recommendation': {'type': (x.get('recommendation') or {}).get('type', 'Skip')}}
+            if x.get('non_runner'):
+                y['non_runner'] = True
+            runners.append(y)
+        races.append({'id': r.get('id'), 'course': r.get('course', ''),
+                      'time': r.get('time', ''), 'runners': runners})
+    return {'date': races_data.get('date', ''),
+            'generated_at': races_data.get('generated_at', ''), 'races': races}
+
+
+def compare_predictions_to_results(predictions: dict, results: list,
+                                   close: dict | None = None) -> dict:
     """
     Compare all predicted races to actual results.
     Returns a structured accuracy report.
@@ -561,6 +601,14 @@ def compare_predictions_to_results(predictions: dict, results: list) -> dict:
     # cover those with a bettable price.
     grade_top = predictions.get('date', '') >= TOP_PICK_SINCE
     top = {'wins': 0, 'total': 0, 'stake': 0.0, 'ret': 0.0}
+    # The same Top Pick as the site showed it at the off: ranked on the
+    # race's last pre-off scrape (history/close_<date>.json), settled at that
+    # scrape's best book price, else SP. Not leak-free in the start-of-day
+    # sense — it's what a visitor saw just before the race, and it's sharper
+    # because the prices are.
+    close_idx = close_races_by_key(close)
+    grade_close = grade_top and bool(close_idx)
+    top_close = {'wins': 0, 'total': 0, 'stake': 0.0, 'ret': 0.0}
 
     for pred_race in predictions.get('races', []):
         result = match_race(pred_race, results)
@@ -666,6 +714,18 @@ def compare_predictions_to_results(predictions: dict, results: list) -> dict:
                 top['stake'] += pl[0]
                 top['ret']   += pl[1]
 
+        cr = close_idx.get(pred_race.get('id')) or close_idx.get(
+            (normalise_name(pred_race.get('course', '')), pred_race.get('time', '')))
+        tpc = top_pick(cr) if (grade_close and cr and result is not None) else None
+        graded = grade_to_win(tpc, result) if tpc else None
+        if graded:
+            won, pl = graded
+            top_close['total'] += 1
+            top_close['wins']  += won
+            if pl:
+                top_close['stake'] += pl[0]
+                top_close['ret']   += pl[1]
+
         if race_result['runners']:
             race_outcomes.append(race_result)
 
@@ -735,6 +795,14 @@ def compare_predictions_to_results(predictions: dict, results: list) -> dict:
                 'ret':   round(top['ret'], 2),
                 'roi':   roi_pct(top),
             }} if grade_top else {}),
+            # The Top Pick at the off (close archive). Absent without one.
+            **({'top_pick_close': {
+                'wins':  top_close['wins'],
+                'total': top_close['total'],
+                'stake': round(top_close['stake'], 2),
+                'ret':   round(top_close['ret'], 2),
+                'roi':   roi_pct(top_close),
+            }} if grade_close else {}),
         },
         'races': race_outcomes,
     }
@@ -796,7 +864,12 @@ def rebuild_accuracy_log(out_dir: str):
             results = json.load(f).get('races', [])
         if not predictions.get('races') or not results:
             continue
-        acc_log.append(compare_predictions_to_results(predictions, results))
+        close_path = os.path.join(hist_dir, f'close_{d}.json')
+        close = None
+        if os.path.exists(close_path):
+            with open(close_path, encoding='utf-8') as f:
+                close = json.load(f)
+        acc_log.append(compare_predictions_to_results(predictions, results, close))
     log(f'Regraded {len(acc_log)} days from {hist_dir}')
     save_accuracy_log(out_dir, acc_log)
 
