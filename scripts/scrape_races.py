@@ -1528,7 +1528,8 @@ def _finalise_non_runner(runner: dict) -> None:
 #
 # The start-of-day archive (history/races_<date>.json) is a SEPARATE, frozen
 # record written once by the first run of the day (see main); the merge only
-# governs the live file.
+# governs the live file. history/close_<date>.json is a slim copy of the live
+# file, rewritten each run, for grading the Top Pick at the off.
 # ─────────────────────────────────────────────────────────────
 
 def _horse_key(name: str) -> str:
@@ -1659,6 +1660,18 @@ def persist_scrape(out_dir: str, today_str: str, races: list,
         json.dump(output, f, ensure_ascii=False, indent=2)
 
     print(f"Written: {out_path}", file=sys.stderr)
+
+    # ── Close archive (Top Pick at the off) ───────────────────────
+    # A slim copy of the live file, rewritten every run. Started races are
+    # frozen in the live file, so by the day's last run each race here stands
+    # as it did at its last scrape before the off. fetch_results.py grades
+    # the Top Pick on it alongside the start-of-day one (it's what a visitor
+    # saw near the off, at sharper prices). Never feeds the scoring model.
+    if merged:
+        os.makedirs(hist_dir, exist_ok=True)
+        with open(os.path.join(hist_dir, f"close_{today_str}.json"), "w", encoding="utf-8") as f:
+            json.dump(strike_rates.fr.close_snapshot(output), f, ensure_ascii=False, indent=1)
+
     print(f"Result:  {len(merged)} races live ({len(races)} from this scrape), "
           f"{sum(r.get('num_runners', 0) for r in merged)} runners", file=sys.stderr)
     return output
