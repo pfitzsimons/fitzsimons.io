@@ -10743,5 +10743,114 @@
       }
     },
     "races": []
+  },
+  {
+    "date": "2026-12-19",
+    "summary": {
+      "overall_pct": 50.0,
+      "win_pct": 50.0,
+      "ew_pct": null,
+      "win_correct": 1,
+      "win_total": 2,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": 10.0,
+      "win_roi": 10.0,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 2.0,
+        "win_ret": 2.2,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 2,
+        "sp": 0
+      },
+      "roi_forecast": {
+        "stake": 2.0,
+        "ret": 2.75
+      },
+      "fav": {
+        "stake": 2.0,
+        "ret": 2.2,
+        "wins": 1
+      },
+      "top_pick": {
+        "wins": 8,
+        "total": 42,
+        "stake": 42.0,
+        "ret": 28.8,
+        "roi": -31.4
+      },
+      "top_pick_close": {
+        "wins": 11,
+        "total": 44,
+        "stake": 44.0,
+        "ret": 32.13,
+        "roi": -27.0
+      }
+    },
+    "races": [
+      {
+        "course": "Ascot",
+        "time": "15:30",
+        "race_name": "Festive Handicap Hurdle (Premier Handicap) (GBB Race)",
+        "date": "2026-12-19",
+        "winner": "Turenne",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 9,
+            "outcome": "incorrect",
+            "sp": 4.0,
+            "horse": "Pioneer Pete",
+            "score": 72.9,
+            "odds": "10/3",
+            "label": "Strong Win Bet",
+            "best_odds": 5.0,
+            "primary": true,
+            "settle_odds": 5.0,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Pioneer Pete"
+      },
+      {
+        "course": "Newcastle",
+        "time": "19:15",
+        "race_name": "Midnite A Next Generation Betting App Handicap",
+        "date": "2026-12-19",
+        "winner": "Uncle Sam",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 2.75,
+            "horse": "Uncle Sam",
+            "score": 72.5,
+            "odds": "7/4",
+            "label": "Strong Win Bet",
+            "best_odds": 2.2,
+            "primary": true,
+            "settle_odds": 2.2,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Uncle Sam"
+      }
+    ]
   }
 ]
