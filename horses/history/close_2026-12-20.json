@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T14:01:49.338787Z",
+ "generated_at": "2026-12-20T14:30:07.845047Z",
  "races": [
   {
    "id": "lingfield-954935",
@@ -982,9 +982,9 @@
    "runners": [
     {
      "horse": "San Juanito",
-     "best_odds_dec": 2.63,
+     "best_odds_dec": 2.38,
      "value": {
-      "model_prob": 0.358
+      "model_prob": 0.394
      },
      "recommendation": {
       "type": "Skip"
@@ -994,7 +994,7 @@
      "horse": "Cixi",
      "best_odds_dec": 3.75,
      "value": {
-      "model_prob": 0.239
+      "model_prob": 0.235
      },
      "recommendation": {
       "type": "Skip"
@@ -1002,9 +1002,9 @@
     },
     {
      "horse": "Yehudi",
-     "best_odds_dec": 4.5,
+     "best_odds_dec": 4.33,
      "value": {
-      "model_prob": 0.194
+      "model_prob": 0.199
      },
      "recommendation": {
       "type": "Skip"
@@ -1012,9 +1012,9 @@
     },
     {
      "horse": "Under The Sun",
-     "best_odds_dec": 5.5,
+     "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.154
+      "model_prob": 0.125
      },
      "recommendation": {
       "type": "Skip"
@@ -1022,9 +1022,9 @@
     },
     {
      "horse": "Zipwire",
-     "best_odds_dec": 15.0,
+     "best_odds_dec": 17.0,
      "value": {
-      "model_prob": 0.049
+      "model_prob": 0.042
      },
      "recommendation": {
       "type": "Skip"
@@ -1034,7 +1034,7 @@
      "horse": "Dancing Terror",
      "best_odds_dec": 101.0,
      "value": {
-      "model_prob": 0.006
+      "model_prob": 0.005
      },
      "recommendation": {
       "type": "Skip"
@@ -1051,7 +1051,7 @@
      "horse": "The Folkes Tiara",
      "best_odds_dec": 2.63,
      "value": {
-      "model_prob": 0.355
+      "model_prob": 0.357
      },
      "recommendation": {
       "type": "Skip"
@@ -1059,9 +1059,9 @@
     },
     {
      "horse": "No But I Will",
-     "best_odds_dec": 8.5,
+     "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.093
+      "model_prob": 0.087
      },
      "recommendation": {
       "type": "Skip"
@@ -1071,7 +1071,7 @@
      "horse": "One Last Glance",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.256
+      "model_prob": 0.257
      },
      "recommendation": {
       "type": "Skip"
@@ -1081,7 +1081,7 @@
      "horse": "William Cody",
      "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.126
+      "model_prob": 0.127
      },
      "recommendation": {
       "type": "Skip"
@@ -1091,7 +1091,7 @@
      "horse": "Onemorefortheroad",
      "best_odds_dec": 5.0,
      "value": {
-      "model_prob": 0.17
+      "model_prob": 0.171
      },
      "recommendation": {
       "type": "Skip"
@@ -1182,10 +1182,20 @@
    "time": "15:15",
    "runners": [
     {
-     "horse": "Breezethroughlife",
-     "best_odds_dec": 2.75,
+     "horse": "Apieceovfortune",
+     "best_odds_dec": null,
      "value": {
-      "model_prob": 0.333
+      "model_prob": 0.221
+     },
+     "recommendation": {
+      "type": "Skip"
+     }
+    },
+    {
+     "horse": "Breezethroughlife",
+     "best_odds_dec": null,
+     "value": {
+      "model_prob": 0.24
      },
      "recommendation": {
       "type": "Skip"
@@ -1193,19 +1203,9 @@
     },
     {
      "horse": "Shengai Enki",
-     "best_odds_dec": 5.0,
+     "best_odds_dec": null,
      "value": {
-      "model_prob": 0.168
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Apieceovfortune",
-     "best_odds_dec": 4.0,
-     "value": {
-      "model_prob": 0.217
+      "model_prob": 0.356
      },
      "recommendation": {
       "type": "Skip"
@@ -1213,9 +1213,9 @@
     },
     {
      "horse": "Gone In Sixty",
-     "best_odds_dec": 4.5,
+     "best_odds_dec": null,
      "value": {
-      "model_prob": 0.19
+      "model_prob": 0.183
      },
      "recommendation": {
       "type": "Skip"
@@ -1223,13 +1223,14 @@
     },
     {
      "horse": "Dartmouth Rose",
-     "best_odds_dec": 8.5,
+     "best_odds_dec": null,
      "value": {
-      "model_prob": 0.092
+      "model_prob": null
      },
      "recommendation": {
       "type": "Skip"
-     }
+     },
+     "non_runner": true
     },
     {
      "horse": "Crac De Megaudais",
