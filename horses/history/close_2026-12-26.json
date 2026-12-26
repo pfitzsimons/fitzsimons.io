@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T14:25:18.950216Z",
+ "generated_at": "2026-12-26T14:45:09.878796Z",
  "races": [
   {
    "id": "lingfield-955243",
@@ -5628,19 +5628,9 @@
    "runners": [
     {
      "horse": "Gaelic Rover",
-     "best_odds_dec": 3.25,
+     "best_odds_dec": 2.5,
      "value": {
-      "model_prob": 0.278
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Count Of Vendome",
-     "best_odds_dec": 4.0,
-     "value": {
-      "model_prob": 0.219
+      "model_prob": 0.37
      },
      "recommendation": {
       "type": "Skip"
@@ -5648,9 +5638,9 @@
     },
     {
      "horse": "Pourquoi Pas Papa",
-     "best_odds_dec": 2.63,
+     "best_odds_dec": 2.38,
      "value": {
-      "model_prob": 0.354
+      "model_prob": 0.392
      },
      "recommendation": {
       "type": "Skip"
@@ -5658,9 +5648,9 @@
     },
     {
      "horse": "Imperfectlyperfect",
-     "best_odds_dec": 9.0,
+     "best_odds_dec": 7.0,
      "value": {
-      "model_prob": 0.087
+      "model_prob": 0.114
      },
      "recommendation": {
       "type": "Skip"
@@ -5668,13 +5658,24 @@
     },
     {
      "horse": "Dance And Glance",
-     "best_odds_dec": 12.0,
+     "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.062
+      "model_prob": 0.124
      },
      "recommendation": {
       "type": "Skip"
      }
+    },
+    {
+     "horse": "Count Of Vendome",
+     "best_odds_dec": null,
+     "value": {
+      "model_prob": null
+     },
+     "recommendation": {
+      "type": "Skip"
+     },
+     "non_runner": true
     }
    ]
   },
@@ -5687,7 +5688,7 @@
      "horse": "Klassy Pearl",
      "best_odds_dec": 4.5,
      "value": {
-      "model_prob": 0.196
+      "model_prob": 0.194
      },
      "recommendation": {
       "type": "Skip"
@@ -5697,7 +5698,7 @@
      "horse": "Livy's Lad",
      "best_odds_dec": 4.5,
      "value": {
-      "model_prob": 0.196
+      "model_prob": 0.194
      },
      "recommendation": {
       "type": "Skip"
@@ -5707,7 +5708,7 @@
      "horse": "Justice Roll",
      "best_odds_dec": 12.0,
      "value": {
-      "model_prob": 0.064
+      "model_prob": 0.063
      },
      "recommendation": {
       "type": "Skip"
@@ -5715,9 +5716,9 @@
     },
     {
      "horse": "Mymilkman",
-     "best_odds_dec": 2.88,
+     "best_odds_dec": 2.75,
      "value": {
-      "model_prob": 0.327
+      "model_prob": 0.34
      },
      "recommendation": {
       "type": "Skip"
@@ -5727,7 +5728,7 @@
      "horse": "Demoiselle Kap",
      "best_odds_dec": 9.5,
      "value": {
-      "model_prob": 0.084
+      "model_prob": 0.083
      },
      "recommendation": {
       "type": "Skip"
@@ -5737,7 +5738,7 @@
      "horse": "Valirann Gold",
      "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.102
+      "model_prob": 0.1
      },
      "recommendation": {
       "type": "Skip"
@@ -5745,9 +5746,9 @@
     },
     {
      "horse": "Kupka Vallis",
-     "best_odds_dec": 23.0,
+     "best_odds_dec": 26.0,
      "value": {
-      "model_prob": 0.03
+      "model_prob": 0.026
      },
      "recommendation": {
       "type": "Skip"
@@ -5941,7 +5942,7 @@
      "horse": "Broomfields Cave",
      "best_odds_dec": 2.88,
      "value": {
-      "model_prob": 0.321
+      "model_prob": 0.316
      },
      "recommendation": {
       "type": "Skip"
@@ -5951,7 +5952,7 @@
      "horse": "Getaway Vic",
      "best_odds_dec": 4.5,
      "value": {
-      "model_prob": 0.193
+      "model_prob": 0.19
      },
      "recommendation": {
       "type": "Skip"
@@ -5961,7 +5962,7 @@
      "horse": "Ivane",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.257
+      "model_prob": 0.253
      },
      "recommendation": {
       "type": "Skip"
@@ -5969,9 +5970,9 @@
     },
     {
      "horse": "Muskerry Rock",
-     "best_odds_dec": 7.5,
+     "best_odds_dec": 7.0,
      "value": {
-      "model_prob": 0.108
+      "model_prob": 0.114
      },
      "recommendation": {
       "type": "Skip"
@@ -5979,9 +5980,9 @@
     },
     {
      "horse": "Mars Harper",
-     "best_odds_dec": 9.0,
+     "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.087
+      "model_prob": 0.098
      },
      "recommendation": {
       "type": "Skip"
@@ -5989,9 +5990,9 @@
     },
     {
      "horse": "Kilbarry Hill",
-     "best_odds_dec": 21.0,
+     "best_odds_dec": 23.0,
      "value": {
-      "model_prob": 0.033
+      "model_prob": 0.029
      },
      "recommendation": {
       "type": "Skip"
@@ -6074,9 +6075,9 @@
    "runners": [
     {
      "horse": "Aguellid",
-     "best_odds_dec": 2.88,
+     "best_odds_dec": 3.0,
      "value": {
-      "model_prob": 0.337
+      "model_prob": 0.321
      },
      "recommendation": {
       "type": "Skip"
@@ -6084,9 +6085,9 @@
     },
     {
      "horse": "Letterston Lady",
-     "best_odds_dec": 9.5,
+     "best_odds_dec": 10.0,
      "value": {
-      "model_prob": 0.086
+      "model_prob": 0.081
      },
      "recommendation": {
       "type": "Skip"
@@ -6094,9 +6095,9 @@
     },
     {
      "horse": "Hardly Surprising",
-     "best_odds_dec": 4.33,
+     "best_odds_dec": 4.0,
      "value": {
-      "model_prob": 0.211
+      "model_prob": 0.231
      },
      "recommendation": {
       "type": "Skip"
@@ -6251,7 +6252,7 @@
      "horse": "Night Chaperone",
      "best_odds_dec": 4.33,
      "value": {
-      "model_prob": 0.179
+      "model_prob": 0.178
      },
      "recommendation": {
       "type": "Skip"
@@ -6281,7 +6282,7 @@
      "horse": "Certain Escape",
      "best_odds_dec": 3.0,
      "value": {
-      "model_prob": 0.272
+      "model_prob": 0.271
      },
      "recommendation": {
       "type": "Skip"
@@ -6291,7 +6292,7 @@
      "horse": "Cracken Smile",
      "best_odds_dec": 4.5,
      "value": {
-      "model_prob": 0.171
+      "model_prob": 0.17
      },
      "recommendation": {
       "type": "Skip"
@@ -6301,7 +6302,7 @@
      "horse": "The Aussie Warbler",
      "best_odds_dec": 10.0,
      "value": {
-      "model_prob": 0.069
+      "model_prob": 0.068
      },
      "recommendation": {
       "type": "Skip"
@@ -6319,9 +6320,9 @@
     },
     {
      "horse": "Heartbreak Prince",
-     "best_odds_dec": 51.0,
+     "best_odds_dec": 41.0,
      "value": {
-      "model_prob": 0.011
+      "model_prob": 0.014
      },
      "recommendation": {
       "type": "Skip"
@@ -6341,7 +6342,7 @@
      "horse": "Some See Stars",
      "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.089
+      "model_prob": 0.088
      },
      "recommendation": {
       "type": "Skip"
@@ -7233,9 +7234,9 @@
    "runners": [
     {
      "horse": "Love Of Neymore",
-     "best_odds_dec": 6.0,
+     "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.144
+      "model_prob": 0.13
      },
      "recommendation": {
       "type": "Skip"
@@ -7245,7 +7246,7 @@
      "horse": "Rialannah",
      "best_odds_dec": 4.5,
      "value": {
-      "model_prob": 0.2
+      "model_prob": 0.199
      },
      "recommendation": {
       "type": "Skip"
@@ -7263,9 +7264,9 @@
     },
     {
      "horse": "Take No Chances",
-     "best_odds_dec": 6.0,
+     "best_odds_dec": 5.5,
      "value": {
-      "model_prob": 0.144
+      "model_prob": 0.158
      },
      "recommendation": {
       "type": "Skip"
@@ -7273,9 +7274,9 @@
     },
     {
      "horse": "That's Nice",
-     "best_odds_dec": 10.0,
+     "best_odds_dec": 9.5,
      "value": {
-      "model_prob": 0.08
+      "model_prob": 0.085
      },
      "recommendation": {
       "type": "Skip"
@@ -7285,7 +7286,7 @@
      "horse": "Betty's Daisy",
      "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.104
+      "model_prob": 0.103
      },
      "recommendation": {
       "type": "Skip"
@@ -7295,7 +7296,7 @@
      "horse": "Della Casa Lunga",
      "best_odds_dec": 7.5,
      "value": {
-      "model_prob": 0.112
+      "model_prob": 0.111
      },
      "recommendation": {
       "type": "Skip"
@@ -7670,7 +7671,7 @@
      "horse": "McMurray",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.262
+      "model_prob": 0.258
      },
      "recommendation": {
       "type": "Skip"
@@ -7680,7 +7681,7 @@
      "horse": "Kenergy",
      "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.059
+      "model_prob": 0.058
      },
      "recommendation": {
       "type": "Skip"
@@ -7690,7 +7691,7 @@
      "horse": "Canvas",
      "best_odds_dec": 4.0,
      "value": {
-      "model_prob": 0.225
+      "model_prob": 0.221
      },
      "recommendation": {
       "type": "Skip"
@@ -7698,9 +7699,9 @@
     },
     {
      "horse": "Sunset On Leros",
-     "best_odds_dec": 4.0,
+     "best_odds_dec": 3.75,
      "value": {
-      "model_prob": 0.225
+      "model_prob": 0.238
      },
      "recommendation": {
       "type": "Skip"
@@ -7710,7 +7711,7 @@
      "horse": "Witch Hunter",
      "best_odds_dec": 7.5,
      "value": {
-      "model_prob": 0.11
+      "model_prob": 0.108
      },
      "recommendation": {
       "type": "Skip"
@@ -7720,7 +7721,7 @@
      "horse": "King's Code",
      "best_odds_dec": 7.0,
      "value": {
-      "model_prob": 0.119
+      "model_prob": 0.117
      },
      "recommendation": {
       "type": "Skip"
