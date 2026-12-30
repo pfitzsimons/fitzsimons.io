@@ -11252,5 +11252,89 @@
       }
     },
     "races": []
+  },
+  {
+    "date": "2026-12-29",
+    "summary": {
+      "overall_pct": 100.0,
+      "win_pct": 100.0,
+      "ew_pct": null,
+      "win_correct": 1,
+      "win_total": 1,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": 18.0,
+      "win_roi": 18.0,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 1.0,
+        "win_ret": 1.18,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 1,
+        "sp": 0
+      },
+      "roi_forecast": {
+        "stake": 1.0,
+        "ret": 1.22
+      },
+      "fav": {
+        "stake": 1.0,
+        "ret": 1.18,
+        "wins": 1
+      },
+      "top_pick": {
+        "wins": 13,
+        "total": 42,
+        "stake": 42.0,
+        "ret": 39.51,
+        "roi": -5.9
+      },
+      "top_pick_close": {
+        "wins": 15,
+        "total": 44,
+        "stake": 44.0,
+        "ret": 40.06,
+        "roi": -9.0
+      }
+    },
+    "races": [
+      {
+        "course": "Leopardstown",
+        "time": "14:40",
+        "race_name": "Ryanair December Hurdle (Grade 1)",
+        "date": "2026-12-29",
+        "winner": "Lossiemouth",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 1.2,
+            "horse": "Lossiemouth",
+            "score": 75.4,
+            "odds": "2/9",
+            "label": "Strong Win Bet",
+            "best_odds": 1.18,
+            "primary": true,
+            "settle_odds": 1.18,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Lossiemouth"
+      }
+    ]
   }
 ]
