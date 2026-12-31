@@ -11336,5 +11336,114 @@
         "favourite": "Lossiemouth"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "summary": {
+      "overall_pct": 100.0,
+      "win_pct": 100.0,
+      "ew_pct": null,
+      "win_correct": 2,
+      "win_total": 2,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": 70.0,
+      "win_roi": 70.0,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 2.0,
+        "win_ret": 3.4,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 2,
+        "sp": 0
+      },
+      "roi_forecast": {
+        "stake": 2.0,
+        "ret": 4.78
+      },
+      "fav": {
+        "stake": 2.0,
+        "ret": 3.4,
+        "wins": 2
+      },
+      "top_pick": {
+        "wins": 10,
+        "total": 21,
+        "stake": 21.0,
+        "ret": 26.85,
+        "roi": 27.9
+      },
+      "top_pick_close": {
+        "wins": 8,
+        "total": 21,
+        "stake": 21.0,
+        "ret": 20.08,
+        "roi": -4.4
+      }
+    },
+    "races": [
+      {
+        "course": "Taunton",
+        "time": "14:00",
+        "race_name": "Byerley Stud Golden Ace Mares' Novices' Hurdle (Listed) (GBB Race)",
+        "date": "2026-12-30",
+        "winner": "Mets Ta Ceinture",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 2.25,
+            "horse": "Mets Ta Ceinture",
+            "score": 73.9,
+            "odds": "8/15",
+            "label": "Strong Win Bet",
+            "best_odds": 1.57,
+            "primary": true,
+            "settle_odds": 1.57,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Mets Ta Ceinture"
+      },
+      {
+        "course": "Newcastle",
+        "time": "17:25",
+        "race_name": "ARC AW Horse Of The Month Bonus Handicap (Div 1)",
+        "date": "2026-12-30",
+        "winner": "Mythical Isle",
+        "runners": [
+          {
+            "rec": "Win",
+            "actual_pos": 1,
+            "outcome": "correct",
+            "sp": 1.83,
+            "horse": "Mythical Isle",
+            "score": 73.4,
+            "odds": "9/4",
+            "label": "Strong Win Bet",
+            "best_odds": 1.83,
+            "primary": true,
+            "settle_odds": 1.83,
+            "settle_basis": "book"
+          }
+        ],
+        "abandoned": false,
+        "favourite": "Mythical Isle"
+      }
+    ]
   }
 ]
