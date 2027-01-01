@@ -9477,35 +9477,7 @@
         "roi": -41.3
       }
     },
-    "races": [
-      {
-        "course": "Newbury",
-        "time": "15:38",
-        "race_name": "Coral 'Pipped-At-The-Post' And Win Handicap Chase (GBB Race)",
-        "date": "2026-11-28",
-        "winner": "Pleasington",
-        "runners": [
-          {
-            "rec": "Win",
-            "actual_pos": null,
-            "outcome": "incorrect",
-            "dnf": true,
-            "casualty": "Fell",
-            "sp": 2.62,
-            "horse": "Un Sens A La Vie",
-            "score": 72.1,
-            "odds": "2/1",
-            "label": "Strong Win Bet",
-            "best_odds": 3.5,
-            "primary": true,
-            "settle_odds": 3.5,
-            "settle_basis": "book"
-          }
-        ],
-        "abandoned": false,
-        "favourite": "Un Sens A La Vie"
-      }
-    ]
+    "races": []
   },
   {
     "date": "2026-11-29",
@@ -11445,5 +11417,63 @@
         "favourite": "Mythical Isle"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "summary": {
+      "overall_pct": null,
+      "win_pct": null,
+      "ew_pct": null,
+      "win_correct": 0,
+      "win_total": 0,
+      "ew_correct": 0,
+      "ew_total": 0,
+      "ew_win_count": 0,
+      "ew_placed_count": 0,
+      "excluded": {
+        "non_runner": 0,
+        "unmatched": 0,
+        "no_result": 0
+      },
+      "excluded_total": 0,
+      "dnf_count": 0,
+      "overall_roi": null,
+      "win_roi": null,
+      "ew_roi": null,
+      "roi": {
+        "win_stake": 0.0,
+        "win_ret": 0.0,
+        "ew_stake": 0.0,
+        "ew_ret": 0.0
+      },
+      "settle_basis": {
+        "book": 0,
+        "sp": 0
+      },
+      "roi_forecast": {
+        "stake": 0.0,
+        "ret": 0.0
+      },
+      "fav": {
+        "stake": 0.0,
+        "ret": 0.0,
+        "wins": 0
+      },
+      "top_pick": {
+        "wins": 14,
+        "total": 29,
+        "stake": 29.0,
+        "ret": 33.82,
+        "roi": 16.6
+      },
+      "top_pick_close": {
+        "wins": 12,
+        "total": 30,
+        "stake": 30.0,
+        "ret": 27.56,
+        "roi": -8.1
+      }
+    },
+    "races": []
   }
 ]
