@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T08:23:25.189650Z",
+ "generated_at": "2027-01-01T08:43:35.792326Z",
  "races": [
   {
    "id": "exeter-955900",
@@ -1081,7 +1081,7 @@
      "horse": "Quickkick",
      "best_odds_dec": 1.33,
      "value": {
-      "model_prob": 0.671
+      "model_prob": 0.68
      },
      "recommendation": {
       "type": "Skip"
@@ -1091,7 +1091,7 @@
      "horse": "Our Rollo",
      "best_odds_dec": 11.0,
      "value": {
-      "model_prob": 0.06
+      "model_prob": 0.061
      },
      "recommendation": {
       "type": "Skip"
@@ -1101,7 +1101,7 @@
      "horse": "Exit Strategy",
      "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.081
+      "model_prob": 0.082
      },
      "recommendation": {
       "type": "Skip"
@@ -1109,9 +1109,9 @@
     },
     {
      "horse": "Bears Socks",
-     "best_odds_dec": 10.0,
+     "best_odds_dec": 11.0,
      "value": {
-      "model_prob": 0.067
+      "model_prob": 0.061
      },
      "recommendation": {
       "type": "Skip"
@@ -1129,9 +1129,9 @@
     },
     {
      "horse": "Irish Ocean",
-     "best_odds_dec": 34.0,
+     "best_odds_dec": 29.0,
      "value": {
-      "model_prob": 0.017
+      "model_prob": 0.02
      },
      "recommendation": {
       "type": "Skip"
@@ -1139,9 +1139,9 @@
     },
     {
      "horse": "Magimax",
-     "best_odds_dec": 34.0,
+     "best_odds_dec": 26.0,
      "value": {
-      "model_prob": 0.017
+      "model_prob": 0.023
      },
      "recommendation": {
       "type": "Skip"
@@ -1149,9 +1149,9 @@
     },
     {
      "horse": "Sub Editor",
-     "best_odds_dec": 26.0,
+     "best_odds_dec": 23.0,
      "value": {
-      "model_prob": 0.022
+      "model_prob": 0.026
      },
      "recommendation": {
       "type": "Skip"
@@ -1161,17 +1161,7 @@
      "horse": "Hoo's The Jet",
      "best_odds_dec": 51.0,
      "value": {
-      "model_prob": 0.01
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Charles Kickham",
-     "best_odds_dec": 41.0,
-     "value": {
-      "model_prob": 0.013
+      "model_prob": 0.011
      },
      "recommendation": {
       "type": "Skip"
@@ -1189,9 +1179,9 @@
     },
     {
      "horse": "Champ Kabai",
-     "best_odds_dec": 41.0,
+     "best_odds_dec": 67.0,
      "value": {
-      "model_prob": 0.013
+      "model_prob": 0.008
      },
      "recommendation": {
       "type": "Skip"
@@ -1226,6 +1216,17 @@
      "recommendation": {
       "type": "Skip"
      }
+    },
+    {
+     "horse": "Charles Kickham",
+     "best_odds_dec": null,
+     "value": {
+      "model_prob": null
+     },
+     "recommendation": {
+      "type": "Skip"
+     },
+     "non_runner": true
     },
     {
      "horse": "Gaelic Storm",
@@ -1314,9 +1315,9 @@
    "runners": [
     {
      "horse": "Kocktail Bleu",
-     "best_odds_dec": 7.5,
+     "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.106
+      "model_prob": 0.124
      },
      "recommendation": {
       "type": "Skip"
@@ -1326,7 +1327,7 @@
      "horse": "Caldwell Potter",
      "best_odds_dec": 17.0,
      "value": {
-      "model_prob": 0.042
+      "model_prob": 0.041
      },
      "recommendation": {
       "type": "Skip"
@@ -1334,9 +1335,9 @@
     },
     {
      "horse": "Kateira",
-     "best_odds_dec": 31.0,
+     "best_odds_dec": 34.0,
      "value": {
-      "model_prob": 0.021
+      "model_prob": 0.019
      },
      "recommendation": {
       "type": "Skip"
@@ -1356,7 +1357,7 @@
      "horse": "Minella Yoga",
      "best_odds_dec": 6.0,
      "value": {
-      "model_prob": 0.137
+      "model_prob": 0.136
      },
      "recommendation": {
       "type": "Skip"
@@ -1364,9 +1365,9 @@
     },
     {
      "horse": "East India Express",
-     "best_odds_dec": 12.0,
+     "best_odds_dec": 10.0,
      "value": {
-      "model_prob": 0.062
+      "model_prob": 0.076
      },
      "recommendation": {
       "type": "Skip"
@@ -1404,9 +1405,9 @@
     },
     {
      "horse": "Indeevar Bleu",
-     "best_odds_dec": 6.5,
+     "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.125
+      "model_prob": 0.092
      },
      "recommendation": {
       "type": "Skip"
@@ -1414,9 +1415,9 @@
     },
     {
      "horse": "Guard Duty",
-     "best_odds_dec": 12.0,
+     "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.062
+      "model_prob": 0.056
      },
      "recommendation": {
       "type": "Skip"
@@ -1424,9 +1425,9 @@
     },
     {
      "horse": "Listentoyourheart",
-     "best_odds_dec": 15.0,
+     "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.048
+      "model_prob": 0.056
      },
      "recommendation": {
       "type": "Skip"
@@ -1454,27 +1455,7 @@
      "horse": "Manuscrit",
      "best_odds_dec": 1.62,
      "value": {
-      "model_prob": 0.547
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "High Kick Kev",
-     "best_odds_dec": 7.5,
-     "value": {
-      "model_prob": 0.095
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Barna",
-     "best_odds_dec": 51.0,
-     "value": {
-      "model_prob": 0.011
+      "model_prob": 0.553
      },
      "recommendation": {
       "type": "Skip"
@@ -1491,10 +1472,20 @@
      }
     },
     {
+     "horse": "High Kick Kev",
+     "best_odds_dec": 7.5,
+     "value": {
+      "model_prob": 0.096
+     },
+     "recommendation": {
+      "type": "Skip"
+     }
+    },
+    {
      "horse": "Captains Speech",
      "best_odds_dec": 3.25,
      "value": {
-      "model_prob": 0.247
+      "model_prob": 0.25
      },
      "recommendation": {
       "type": "Skip"
@@ -1514,7 +1505,7 @@
      "horse": "Marie D'angos",
      "best_odds_dec": 21.0,
      "value": {
-      "model_prob": 0.029
+      "model_prob": 0.03
      },
      "recommendation": {
       "type": "Skip"
@@ -1549,6 +1540,17 @@
      "recommendation": {
       "type": "Skip"
      }
+    },
+    {
+     "horse": "Barna",
+     "best_odds_dec": null,
+     "value": {
+      "model_prob": null
+     },
+     "recommendation": {
+      "type": "Skip"
+     },
+     "non_runner": true
     }
    ]
   },
@@ -1589,9 +1591,9 @@
     },
     {
      "horse": "The Kemble Brewery",
-     "best_odds_dec": 8.0,
+     "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.086
+      "model_prob": 0.08
      },
      "recommendation": {
       "type": "Skip"
@@ -1619,9 +1621,9 @@
     },
     {
      "horse": "A'ellie",
-     "best_odds_dec": 51.0,
+     "best_odds_dec": 34.0,
      "value": {
-      "model_prob": 0.01
+      "model_prob": 0.016
      },
      "recommendation": {
       "type": "Skip"
@@ -1705,7 +1707,7 @@
      "horse": "Empty Nest",
      "best_odds_dec": 3.25,
      "value": {
-      "model_prob": 0.282
+      "model_prob": 0.281
      },
      "recommendation": {
       "type": "Skip"
@@ -1713,9 +1715,9 @@
     },
     {
      "horse": "Knacker Trapper",
-     "best_odds_dec": 5.5,
+     "best_odds_dec": 6.0,
      "value": {
-      "model_prob": 0.155
+      "model_prob": 0.139
      },
      "recommendation": {
       "type": "Skip"
@@ -1723,9 +1725,9 @@
     },
     {
      "horse": "Huit Reflets",
-     "best_odds_dec": 7.0,
+     "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.117
+      "model_prob": 0.1
      },
      "recommendation": {
       "type": "Skip"
@@ -1733,9 +1735,9 @@
     },
     {
      "horse": "Eastern Storm",
-     "best_odds_dec": 2.63,
+     "best_odds_dec": 2.38,
      "value": {
-      "model_prob": 0.359
+      "model_prob": 0.401
      },
      "recommendation": {
       "type": "Skip"
@@ -1743,9 +1745,9 @@
     },
     {
      "horse": "Tigga Time",
-     "best_odds_dec": 10.0,
+     "best_odds_dec": 11.0,
      "value": {
-      "model_prob": 0.078
+      "model_prob": 0.07
      },
      "recommendation": {
       "type": "Skip"
@@ -1772,7 +1774,7 @@
      "horse": "Gingerbred",
      "best_odds_dec": 4.0,
      "value": {
-      "model_prob": 0.23
+      "model_prob": 0.228
      },
      "recommendation": {
       "type": "Skip"
@@ -1780,9 +1782,9 @@
     },
     {
      "horse": "Snapdance",
-     "best_odds_dec": 3.25,
+     "best_odds_dec": 3.0,
      "value": {
-      "model_prob": 0.291
+      "model_prob": 0.316
      },
      "recommendation": {
       "type": "Skip"
@@ -1792,17 +1794,7 @@
      "horse": "Badbury Rings",
      "best_odds_dec": 5.0,
      "value": {
-      "model_prob": 0.178
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Billy Boi Blue",
-     "best_odds_dec": 26.0,
-     "value": {
-      "model_prob": 0.027
+      "model_prob": 0.176
      },
      "recommendation": {
       "type": "Skip"
@@ -1812,7 +1804,7 @@
      "horse": "Draco Malfoy",
      "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.132
+      "model_prob": 0.131
      },
      "recommendation": {
       "type": "Skip"
@@ -1820,9 +1812,9 @@
     },
     {
      "horse": "Lightonthewing",
-     "best_odds_dec": 15.0,
+     "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.051
+      "model_prob": 0.059
      },
      "recommendation": {
       "type": "Skip"
@@ -1832,11 +1824,22 @@
      "horse": "Bold Endeavour",
      "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.091
+      "model_prob": 0.09
      },
      "recommendation": {
       "type": "Skip"
      }
+    },
+    {
+     "horse": "Billy Boi Blue",
+     "best_odds_dec": null,
+     "value": {
+      "model_prob": null
+     },
+     "recommendation": {
+      "type": "Skip"
+     },
+     "non_runner": true
     }
    ]
   },
@@ -2053,7 +2056,7 @@
      "horse": "Rory's Gold",
      "best_odds_dec": 5.0,
      "value": {
-      "model_prob": 0.181
+      "model_prob": 0.177
      },
      "recommendation": {
       "type": "Skip"
@@ -2063,7 +2066,7 @@
      "horse": "Golspie",
      "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.099
+      "model_prob": 0.097
      },
      "recommendation": {
       "type": "Skip"
@@ -2071,9 +2074,9 @@
     },
     {
      "horse": "Geo",
-     "best_odds_dec": 3.75,
+     "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.251
+      "model_prob": 0.266
      },
      "recommendation": {
       "type": "Skip"
@@ -2083,7 +2086,7 @@
      "horse": "Titian",
      "best_odds_dec": 10.0,
      "value": {
-      "model_prob": 0.082
+      "model_prob": 0.08
      },
      "recommendation": {
       "type": "Skip"
@@ -2093,7 +2096,7 @@
      "horse": "Haveyoumissedme",
      "best_odds_dec": 6.0,
      "value": {
-      "model_prob": 0.147
+      "model_prob": 0.144
      },
      "recommendation": {
       "type": "Skip"
@@ -2103,7 +2106,7 @@
      "horse": "Humble Spark",
      "best_odds_dec": 5.0,
      "value": {
-      "model_prob": 0.181
+      "model_prob": 0.177
      },
      "recommendation": {
       "type": "Skip"
@@ -2113,7 +2116,7 @@
      "horse": "Seventy",
      "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.061
+      "model_prob": 0.059
      },
      "recommendation": {
       "type": "Skip"
@@ -2130,7 +2133,7 @@
      "horse": "Johnny Cakes",
      "best_odds_dec": 10.0,
      "value": {
-      "model_prob": 0.063
+      "model_prob": 0.066
      },
      "recommendation": {
       "type": "Skip"
@@ -2140,7 +2143,7 @@
      "horse": "Jonzac",
      "best_odds_dec": 2.75,
      "value": {
-      "model_prob": 0.276
+      "model_prob": 0.288
      },
      "recommendation": {
       "type": "Skip"
@@ -2150,7 +2153,7 @@
      "horse": "Lord De Choisel",
      "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.071
+      "model_prob": 0.074
      },
      "recommendation": {
       "type": "Skip"
@@ -2160,7 +2163,7 @@
      "horse": "The Cobblers Wife",
      "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.103
+      "model_prob": 0.108
      },
      "recommendation": {
       "type": "Skip"
@@ -2170,7 +2173,7 @@
      "horse": "Deep Warrior",
      "best_odds_dec": 7.0,
      "value": {
-      "model_prob": 0.095
+      "model_prob": 0.099
      },
      "recommendation": {
       "type": "Skip"
@@ -2180,7 +2183,7 @@
      "horse": "The Ducks Walk",
      "best_odds_dec": 15.0,
      "value": {
-      "model_prob": 0.04
+      "model_prob": 0.041
      },
      "recommendation": {
       "type": "Skip"
@@ -2190,7 +2193,7 @@
      "horse": "Menas Miracle",
      "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.047
+      "model_prob": 0.049
      },
      "recommendation": {
       "type": "Skip"
@@ -2200,7 +2203,7 @@
      "horse": "Ray Gun",
      "best_odds_dec": 29.0,
      "value": {
-      "model_prob": 0.019
+      "model_prob": 0.02
      },
      "recommendation": {
       "type": "Skip"
@@ -2210,17 +2213,7 @@
      "horse": "Roccabaker",
      "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.047
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Miss Lia",
-     "best_odds_dec": 13.0,
-     "value": {
-      "model_prob": 0.047
+      "model_prob": 0.049
      },
      "recommendation": {
       "type": "Skip"
@@ -2230,7 +2223,7 @@
      "horse": "Mullanour",
      "best_odds_dec": 17.0,
      "value": {
-      "model_prob": 0.034
+      "model_prob": 0.036
      },
      "recommendation": {
       "type": "Skip"
@@ -2240,7 +2233,7 @@
      "horse": "Scathach",
      "best_odds_dec": 21.0,
      "value": {
-      "model_prob": 0.027
+      "model_prob": 0.028
      },
      "recommendation": {
       "type": "Skip"
@@ -2250,7 +2243,7 @@
      "horse": "Toor Moon",
      "best_odds_dec": 26.0,
      "value": {
-      "model_prob": 0.021
+      "model_prob": 0.022
      },
      "recommendation": {
       "type": "Skip"
@@ -2260,7 +2253,7 @@
      "horse": "Cloonbonniffe",
      "best_odds_dec": 12.0,
      "value": {
-      "model_prob": 0.051
+      "model_prob": 0.054
      },
      "recommendation": {
       "type": "Skip"
@@ -2268,9 +2261,9 @@
     },
     {
      "horse": "Western Opera",
-     "best_odds_dec": 34.0,
+     "best_odds_dec": 29.0,
      "value": {
-      "model_prob": 0.016
+      "model_prob": 0.02
      },
      "recommendation": {
       "type": "Skip"
@@ -2310,11 +2303,22 @@
      "horse": "Esticky End",
      "best_odds_dec": 67.0,
      "value": {
-      "model_prob": 0.007
+      "model_prob": 0.008
      },
      "recommendation": {
       "type": "Skip"
      }
+    },
+    {
+     "horse": "Miss Lia",
+     "best_odds_dec": null,
+     "value": {
+      "model_prob": null
+     },
+     "recommendation": {
+      "type": "Skip"
+     },
+     "non_runner": true
     }
    ]
   },
@@ -2345,9 +2349,9 @@
     },
     {
      "horse": "Melody De Vega",
-     "best_odds_dec": 11.0,
+     "best_odds_dec": 12.0,
      "value": {
-      "model_prob": 0.071
+      "model_prob": 0.064
      },
      "recommendation": {
       "type": "Skip"
@@ -2365,9 +2369,9 @@
     },
     {
      "horse": "Allaire",
-     "best_odds_dec": 21.0,
+     "best_odds_dec": 15.0,
      "value": {
-      "model_prob": 0.034
+      "model_prob": 0.05
      },
      "recommendation": {
       "type": "Skip"
@@ -2405,9 +2409,9 @@
     },
     {
      "horse": "Helga",
-     "best_odds_dec": 11.0,
+     "best_odds_dec": 12.0,
      "value": {
-      "model_prob": 0.071
+      "model_prob": 0.064
      },
      "recommendation": {
       "type": "Skip"
@@ -2970,7 +2974,7 @@
      "horse": "Titainium",
      "best_odds_dec": 3.25,
      "value": {
-      "model_prob": 0.272
+      "model_prob": 0.265
      },
      "recommendation": {
       "type": "Skip"
@@ -2978,9 +2982,9 @@
     },
     {
      "horse": "Prince Achille",
-     "best_odds_dec": 10.0,
+     "best_odds_dec": 9.5,
      "value": {
-      "model_prob": 0.075
+      "model_prob": 0.078
      },
      "recommendation": {
       "type": "Skip"
@@ -2990,7 +2994,7 @@
      "horse": "Habari",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.25
+      "model_prob": 0.243
      },
      "recommendation": {
       "type": "Skip"
@@ -3000,7 +3004,7 @@
      "horse": "Annandale",
      "best_odds_dec": 34.0,
      "value": {
-      "model_prob": 0.019
+      "model_prob": 0.018
      },
      "recommendation": {
       "type": "Skip"
@@ -3010,7 +3014,7 @@
      "horse": "Alpine Sierra",
      "best_odds_dec": 15.0,
      "value": {
-      "model_prob": 0.047
+      "model_prob": 0.046
      },
      "recommendation": {
       "type": "Skip"
@@ -3020,7 +3024,7 @@
      "horse": "Bruce Banner",
      "best_odds_dec": 10.0,
      "value": {
-      "model_prob": 0.075
+      "model_prob": 0.073
      },
      "recommendation": {
       "type": "Skip"
@@ -3030,7 +3034,7 @@
      "horse": "Spirit Of Nature",
      "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.097
+      "model_prob": 0.095
      },
      "recommendation": {
       "type": "Skip"
@@ -3040,7 +3044,7 @@
      "horse": "Jedhi Knight",
      "best_odds_dec": 31.0,
      "value": {
-      "model_prob": 0.021
+      "model_prob": 0.02
      },
      "recommendation": {
       "type": "Skip"
@@ -3060,7 +3064,7 @@
      "horse": "Eagles Dream",
      "best_odds_dec": 21.0,
      "value": {
-      "model_prob": 0.032
+      "model_prob": 0.031
      },
      "recommendation": {
       "type": "Skip"
@@ -3068,9 +3072,9 @@
     },
     {
      "horse": "Letmeseethecolts",
-     "best_odds_dec": 10.0,
+     "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.075
+      "model_prob": 0.095
      },
      "recommendation": {
       "type": "Skip"
@@ -3097,7 +3101,7 @@
      "horse": "The Big Westerner",
      "best_odds_dec": 1.91,
      "value": {
-      "model_prob": 0.504
+      "model_prob": 0.5
      },
      "recommendation": {
       "type": "Skip"
@@ -3107,7 +3111,7 @@
      "horse": "Champ Kiely",
      "best_odds_dec": 5.0,
      "value": {
-      "model_prob": 0.168
+      "model_prob": 0.166
      },
      "recommendation": {
       "type": "Skip"
@@ -3117,7 +3121,7 @@
      "horse": "Soldier In Milan",
      "best_odds_dec": 6.0,
      "value": {
-      "model_prob": 0.136
+      "model_prob": 0.135
      },
      "recommendation": {
       "type": "Skip"
@@ -3125,9 +3129,9 @@
     },
     {
      "horse": "Ile Atlantique",
-     "best_odds_dec": 15.0,
+     "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.048
+      "model_prob": 0.056
      },
      "recommendation": {
       "type": "Skip"
@@ -3137,7 +3141,7 @@
      "horse": "Impaire Et Passe",
      "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.092
+      "model_prob": 0.091
      },
      "recommendation": {
       "type": "Skip"
@@ -3147,7 +3151,7 @@
      "horse": "Lecky Watson",
      "best_odds_dec": 26.0,
      "value": {
-      "model_prob": 0.026
+      "model_prob": 0.025
      },
      "recommendation": {
       "type": "Skip"
@@ -3251,7 +3255,7 @@
      "horse": "Hillberry Hill",
      "best_odds_dec": 4.0,
      "value": {
-      "model_prob": 0.239
+      "model_prob": 0.236
      },
      "recommendation": {
       "type": "Skip"
@@ -3261,7 +3265,7 @@
      "horse": "A Perfect Day",
      "best_odds_dec": 5.5,
      "value": {
-      "model_prob": 0.166
+      "model_prob": 0.164
      },
      "recommendation": {
       "type": "Skip"
@@ -3269,9 +3273,9 @@
     },
     {
      "horse": "Freshers Week",
-     "best_odds_dec": 9.0,
+     "best_odds_dec": 7.5,
      "value": {
-      "model_prob": 0.095
+      "model_prob": 0.115
      },
      "recommendation": {
       "type": "Skip"
@@ -3279,9 +3283,9 @@
     },
     {
      "horse": "Spike Jones",
-     "best_odds_dec": 17.0,
+     "best_odds_dec": 19.0,
      "value": {
-      "model_prob": 0.046
+      "model_prob": 0.04
      },
      "recommendation": {
       "type": "Skip"
@@ -3289,9 +3293,9 @@
     },
     {
      "horse": "Doughmore Bay",
-     "best_odds_dec": 15.0,
+     "best_odds_dec": 19.0,
      "value": {
-      "model_prob": 0.053
+      "model_prob": 0.04
      },
      "recommendation": {
       "type": "Skip"
@@ -3301,7 +3305,7 @@
      "horse": "Horaces Pearl",
      "best_odds_dec": 5.5,
      "value": {
-      "model_prob": 0.166
+      "model_prob": 0.164
      },
      "recommendation": {
       "type": "Skip"
@@ -3309,9 +3313,9 @@
     },
     {
      "horse": "Gold For Alec",
-     "best_odds_dec": 12.0,
+     "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.068
+      "model_prob": 0.061
      },
      "recommendation": {
       "type": "Skip"
@@ -3321,7 +3325,7 @@
      "horse": "Kalium",
      "best_odds_dec": 7.0,
      "value": {
-      "model_prob": 0.126
+      "model_prob": 0.124
      },
      "recommendation": {
       "type": "Skip"
@@ -3331,7 +3335,7 @@
      "horse": "Moon Rocket",
      "best_odds_dec": 34.0,
      "value": {
-      "model_prob": 0.021
+      "model_prob": 0.02
      },
      "recommendation": {
       "type": "Skip"
@@ -3339,9 +3343,9 @@
     },
     {
      "horse": "Deep Cave",
-     "best_odds_dec": 34.0,
+     "best_odds_dec": 21.0,
      "value": {
-      "model_prob": 0.021
+      "model_prob": 0.035
      },
      "recommendation": {
       "type": "Skip"
@@ -3918,9 +3922,9 @@
    "runners": [
     {
      "horse": "Palms Oasis",
-     "best_odds_dec": 3.0,
+     "best_odds_dec": 3.25,
      "value": {
-      "model_prob": 0.307
+      "model_prob": 0.285
      },
      "recommendation": {
       "type": "Skip"
@@ -3930,7 +3934,7 @@
      "horse": "Lord Ragnar",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.258
+      "model_prob": 0.262
      },
      "recommendation": {
       "type": "Skip"
@@ -3940,7 +3944,7 @@
      "horse": "Zambezi Shark",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.258
+      "model_prob": 0.262
      },
      "recommendation": {
       "type": "Skip"
@@ -3950,7 +3954,7 @@
      "horse": "Angel Sense",
      "best_odds_dec": 8.0,
      "value": {
-      "model_prob": 0.1
+      "model_prob": 0.102
      },
      "recommendation": {
       "type": "Skip"
@@ -3958,9 +3962,9 @@
     },
     {
      "horse": "My A'ali Baba",
-     "best_odds_dec": 10.0,
+     "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.078
+      "model_prob": 0.089
      },
      "recommendation": {
       "type": "Skip"
@@ -4109,9 +4113,9 @@
    "runners": [
     {
      "horse": "Crystal Wings",
-     "best_odds_dec": 8.0,
+     "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.097
+      "model_prob": 0.084
      },
      "recommendation": {
       "type": "Skip"
@@ -4119,9 +4123,9 @@
     },
     {
      "horse": "Oakworth",
-     "best_odds_dec": 3.5,
+     "best_odds_dec": 3.25,
      "value": {
-      "model_prob": 0.251
+      "model_prob": 0.27
      },
      "recommendation": {
       "type": "Skip"
@@ -4131,7 +4135,7 @@
      "horse": "Call Me Colin",
      "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.056
+      "model_prob": 0.055
      },
      "recommendation": {
       "type": "Skip"
@@ -4139,9 +4143,9 @@
     },
     {
      "horse": "Santino",
-     "best_odds_dec": 15.0,
+     "best_odds_dec": 17.0,
      "value": {
-      "model_prob": 0.048
+      "model_prob": 0.041
      },
      "recommendation": {
       "type": "Skip"
@@ -4169,16 +4173,6 @@
     },
     {
      "horse": "Iced Spirit",
-     "best_odds_dec": 41.0,
-     "value": {
-      "model_prob": 0.015
-     },
-     "recommendation": {
-      "type": "Skip"
-     }
-    },
-    {
-     "horse": "Hawkpitt",
      "best_odds_dec": 51.0,
      "value": {
       "model_prob": 0.012
@@ -4188,10 +4182,20 @@
      }
     },
     {
+     "horse": "Hawkpitt",
+     "best_odds_dec": 67.0,
+     "value": {
+      "model_prob": 0.009
+     },
+     "recommendation": {
+      "type": "Skip"
+     }
+    },
+    {
      "horse": "Noble Viking",
      "best_odds_dec": 3.5,
      "value": {
-      "model_prob": 0.251
+      "model_prob": 0.248
      },
      "recommendation": {
       "type": "Skip"
@@ -4199,9 +4203,9 @@
     },
     {
      "horse": "Too Many Acres",
-     "best_odds_dec": 8.0,
+     "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.097
+      "model_prob": 0.09
      },
      "recommendation": {
       "type": "Skip"
@@ -4239,9 +4243,9 @@
     },
     {
      "horse": "Richmond Park",
-     "best_odds_dec": 7.5,
+     "best_odds_dec": 6.5,
      "value": {
-      "model_prob": 0.105
+      "model_prob": 0.122
      },
      "recommendation": {
       "type": "Skip"
@@ -4744,9 +4748,9 @@
    "runners": [
     {
      "horse": "Al Capony",
-     "best_odds_dec": 2.1,
+     "best_odds_dec": 2.2,
      "value": {
-      "model_prob": 0.44
+      "model_prob": 0.426
      },
      "recommendation": {
       "type": "Skip"
@@ -4756,7 +4760,7 @@
      "horse": "Vendor",
      "best_odds_dec": 7.5,
      "value": {
-      "model_prob": 0.103
+      "model_prob": 0.105
      },
      "recommendation": {
       "type": "Skip"
@@ -4764,9 +4768,9 @@
     },
     {
      "horse": "Snicket",
-     "best_odds_dec": 6.5,
+     "best_odds_dec": 7.0,
      "value": {
-      "model_prob": 0.121
+      "model_prob": 0.114
      },
      "recommendation": {
       "type": "Skip"
@@ -4774,9 +4778,9 @@
     },
     {
      "horse": "Folkham",
-     "best_odds_dec": 23.0,
+     "best_odds_dec": 26.0,
      "value": {
-      "model_prob": 0.029
+      "model_prob": 0.025
      },
      "recommendation": {
       "type": "Skip"
@@ -4786,7 +4790,7 @@
      "horse": "Marcus Vitruvius",
      "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.055
+      "model_prob": 0.056
      },
      "recommendation": {
       "type": "Skip"
@@ -4796,7 +4800,7 @@
      "horse": "Hayati",
      "best_odds_dec": 15.0,
      "value": {
-      "model_prob": 0.047
+      "model_prob": 0.048
      },
      "recommendation": {
       "type": "Skip"
@@ -4814,9 +4818,9 @@
     },
     {
      "horse": "Lord Lightning",
-     "best_odds_dec": 23.0,
+     "best_odds_dec": 21.0,
      "value": {
-      "model_prob": 0.029
+      "model_prob": 0.032
      },
      "recommendation": {
       "type": "Skip"
@@ -4826,7 +4830,7 @@
      "horse": "Vegas Gold",
      "best_odds_dec": 15.0,
      "value": {
-      "model_prob": 0.047
+      "model_prob": 0.048
      },
      "recommendation": {
       "type": "Skip"
@@ -4854,9 +4858,9 @@
     },
     {
      "horse": "Nostrae De Cougny",
-     "best_odds_dec": 17.0,
+     "best_odds_dec": 13.0,
      "value": {
-      "model_prob": 0.04
+      "model_prob": 0.056
      },
      "recommendation": {
       "type": "Skip"
@@ -4866,7 +4870,7 @@
      "horse": "Nelouba",
      "best_odds_dec": 34.0,
      "value": {
-      "model_prob": 0.018
+      "model_prob": 0.019
      },
      "recommendation": {
       "type": "Skip"
@@ -4874,9 +4878,9 @@
     },
     {
      "horse": "Last Of My Kind",
-     "best_odds_dec": 67.0,
+     "best_odds_dec": 81.0,
      "value": {
-      "model_prob": 0.008
+      "model_prob": 0.007
      },
      "recommendation": {
       "type": "Skip"
@@ -4886,7 +4890,7 @@
      "horse": "Ignite The Night",
      "best_odds_dec": 67.0,
      "value": {
-      "model_prob": 0.008
+      "model_prob": 0.009
      },
      "recommendation": {
       "type": "Skip"
@@ -5265,7 +5269,7 @@
      "horse": "Concert Boy",
      "best_odds_dec": 3.25,
      "value": {
-      "model_prob": 0.27
+      "model_prob": 0.263
      },
      "recommendation": {
       "type": "Skip"
@@ -5275,7 +5279,7 @@
      "horse": "Nakatomi",
      "best_odds_dec": 3.75,
      "value": {
-      "model_prob": 0.229
+      "model_prob": 0.224
      },
      "recommendation": {
       "type": "Skip"
@@ -5285,7 +5289,7 @@
      "horse": "Trais Fluors",
      "best_odds_dec": 15.0,
      "value": {
-      "model_prob": 0.047
+      "model_prob": 0.046
      },
      "recommendation": {
       "type": "Skip"
@@ -5295,7 +5299,7 @@
      "horse": "Archangel Josepi",
      "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.09
+      "model_prob": 0.088
      },
      "recommendation": {
       "type": "Skip"
@@ -5303,9 +5307,9 @@
     },
     {
      "horse": "Walk On Walk On",
-     "best_odds_dec": 11.0,
+     "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.067
+      "model_prob": 0.082
      },
      "recommendation": {
       "type": "Skip"
@@ -5325,7 +5329,7 @@
      "horse": "Ana Emaraaty",
      "best_odds_dec": 8.5,
      "value": {
-      "model_prob": 0.09
+      "model_prob": 0.088
      },
      "recommendation": {
       "type": "Skip"
@@ -5335,7 +5339,7 @@
      "horse": "Marlena's Prince",
      "best_odds_dec": 67.0,
      "value": {
-      "model_prob": 0.009
+      "model_prob": 0.008
      },
      "recommendation": {
       "type": "Skip"
@@ -5345,7 +5349,7 @@
      "horse": "Union Island",
      "best_odds_dec": 9.0,
      "value": {
-      "model_prob": 0.084
+      "model_prob": 0.082
      },
      "recommendation": {
       "type": "Skip"
@@ -5353,9 +5357,9 @@
     },
     {
      "horse": "Abu Royal",
-     "best_odds_dec": 21.0,
+     "best_odds_dec": 17.0,
      "value": {
-      "model_prob": 0.032
+      "model_prob": 0.04
      },
      "recommendation": {
       "type": "Skip"
@@ -5375,7 +5379,7 @@
      "horse": "Bosom Pals",
      "best_odds_dec": 17.0,
      "value": {
-      "model_prob": 0.041
+      "model_prob": 0.04
      },
      "recommendation": {
       "type": "Skip"
